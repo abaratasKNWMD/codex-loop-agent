@@ -1,0 +1,894 @@
+{
+  "generated_at": "2026-05-04T10:33:52.758980+00:00",
+  "success_count": 52,
+  "failure_count": 0,
+  "results": [
+    {
+      "source_id": "real_legal_tax_eurlex_transfer_pricing_proposal_2023_529",
+      "cluster": "legal_tax",
+      "title": "European Commission transfer pricing in the EU page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/business-taxation/transfer-pricing-eu_en",
+      "path": "data\\raw\\dropbox\\legal_tax\\ec-transfer-pricing-in-the-eu.txt",
+      "bytes": 2246,
+      "line_count": 24,
+      "word_count": 284
+    },
+    {
+      "source_id": "real_legal_tax_eurlex_admin_cooperation_2011_16",
+      "cluster": "legal_tax",
+      "title": "European Commission proposal for harmonised transfer pricing rules in the EU",
+      "url": "https://taxation-customs.ec.europa.eu/taxation-1/corporate-taxation/proposal-harmonised-transfer-pricing-rules-eu_en",
+      "path": "data\\raw\\dropbox\\legal_tax\\ec-proposal-harmonised-transfer-pricing-rules.txt",
+      "bytes": 3461,
+      "line_count": 34,
+      "word_count": 453
+    },
+    {
+      "source_id": "real_legal_tax_dac4_country_by_country_reporting",
+      "cluster": "legal_tax",
+      "title": "European Commission DAC4 country-by-country reporting page",
+      "url": "https://taxation-customs.ec.europa.eu/country-country-reporting_en",
+      "path": "data\\raw\\dropbox\\legal_tax\\ec-dac4-country-by-country-reporting.txt",
+      "bytes": 4147,
+      "line_count": 47,
+      "word_count": 579
+    },
+    {
+      "source_id": "real_legal_tax_dac_admin_cooperation",
+      "cluster": "legal_tax",
+      "title": "European Commission directive on administrative cooperation page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/tax-co-operation-and-control/administrative-co-operation-and-mutual-assistance/enhanced-administrative-cooperation-field-direct-taxation_en",
+      "path": "data\\raw\\dropbox\\legal_tax\\ec-directive-administrative-cooperation.txt",
+      "bytes": 15271,
+      "line_count": 122,
+      "word_count": 2196
+    },
+    {
+      "source_id": "real_legal_tax_vat_directive",
+      "cluster": "legal_tax",
+      "title": "European Commission VAT Directive page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive_en",
+      "path": "data\\raw\\dropbox\\legal_tax\\ec-vat-directive.txt",
+      "bytes": 4416,
+      "line_count": 61,
+      "word_count": 596
+    },
+    {
+      "source_id": "real_legal_tax_vat_rates",
+      "cluster": "legal_tax",
+      "title": "European Commission VAT rates page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/vat-rates_en",
+      "path": "data\\raw\\dropbox\\legal_tax\\ec-vat-rates.txt",
+      "bytes": 3071,
+      "line_count": 34,
+      "word_count": 463
+    },
+    {
+      "source_id": "real_legal_tax_vat_exemptions",
+      "cluster": "legal_tax",
+      "title": "European Commission VAT exemptions page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/vat-exemptions_en",
+      "path": "data\\raw\\dropbox\\legal_tax\\ec-vat-exemptions.txt",
+      "bytes": 3246,
+      "line_count": 36,
+      "word_count": 480
+    },
+    {
+      "source_id": "real_legal_tax_merger_directive",
+      "cluster": "legal_tax",
+      "title": "European Commission Merger Directive page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/business-taxation/merger-directive_en",
+      "path": "data\\raw\\dropbox\\legal_tax\\ec-merger-directive.txt",
+      "bytes": 2307,
+      "line_count": 26,
+      "word_count": 313
+    },
+    {
+      "source_id": "real_legal_tax_taxable_transactions",
+      "cluster": "legal_tax",
+      "title": "European Commission taxable transactions page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/taxable-transactions_en",
+      "path": "data\\raw\\dropbox\\legal_tax\\ec-taxable-transactions.txt",
+      "bytes": 14806,
+      "line_count": 173,
+      "word_count": 2319
+    },
+    {
+      "source_id": "real_legal_tax_place_of_taxation",
+      "cluster": "legal_tax",
+      "title": "European Commission place of taxation page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/place-taxation_en",
+      "path": "data\\raw\\dropbox\\legal_tax\\ec-place-of-taxation.txt",
+      "bytes": 12355,
+      "line_count": 81,
+      "word_count": 1990
+    },
+    {
+      "source_id": "real_legal_tax_vat_derogations",
+      "cluster": "legal_tax",
+      "title": "European Commission VAT derogations page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/vat-derogations_en",
+      "path": "data\\raw\\dropbox\\legal_tax\\ec-vat-derogations.txt",
+      "bytes": 2843,
+      "line_count": 25,
+      "word_count": 390
+    },
+    {
+      "source_id": "real_regtech_cyber_nis2_directive",
+      "cluster": "regtech_cyber",
+      "title": "European Commission NIS2 directive policy page",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive",
+      "path": "data\\raw\\dropbox\\regtech_cyber\\nis2-directive-eu-policy.txt",
+      "bytes": 6790,
+      "line_count": 53,
+      "word_count": 916
+    },
+    {
+      "source_id": "real_regtech_cyber_dora_esma_overview",
+      "cluster": "regtech_cyber",
+      "title": "ESMA DORA overview",
+      "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+      "path": "data\\raw\\dropbox\\regtech_cyber\\dora-esma-overview.txt",
+      "bytes": 10622,
+      "line_count": 103,
+      "word_count": 1331
+    },
+    {
+      "source_id": "real_regtech_cyber_enisa_nis2_overview",
+      "cluster": "regtech_cyber",
+      "title": "ENISA NIS2 overview page",
+      "url": "https://www.enisa.europa.eu/topics/state-of-cybersecurity-in-the-eu/cybersecurity-policies/nis-directive-2",
+      "path": "data\\raw\\dropbox\\regtech_cyber\\enisa-nis2-overview.txt",
+      "bytes": 3364,
+      "line_count": 43,
+      "word_count": 446
+    },
+    {
+      "source_id": "real_regtech_cyber_eba_dora_framework",
+      "cluster": "regtech_cyber",
+      "title": "EBA Digital Operational Resilience Act page",
+      "url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act",
+      "path": "data\\raw\\dropbox\\regtech_cyber\\eba-dora-framework.txt",
+      "bytes": 4628,
+      "line_count": 49,
+      "word_count": 586
+    },
+    {
+      "source_id": "real_regtech_cyber_eba_dora_oversight",
+      "cluster": "regtech_cyber",
+      "title": "EBA DORA oversight page",
+      "url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/dora-oversight",
+      "path": "data\\raw\\dropbox\\regtech_cyber\\eba-dora-oversight.txt",
+      "bytes": 11110,
+      "line_count": 116,
+      "word_count": 1570
+    },
+    {
+      "source_id": "real_regtech_cyber_eba_dora_reporting_preparation",
+      "cluster": "regtech_cyber",
+      "title": "EBA DORA reporting preparation page",
+      "url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/preparation-dora-application",
+      "path": "data\\raw\\dropbox\\regtech_cyber\\eba-dora-reporting-preparation.txt",
+      "bytes": 4856,
+      "line_count": 72,
+      "word_count": 665
+    },
+    {
+      "source_id": "real_regtech_cyber_enisa_nis2_guidance_news",
+      "cluster": "regtech_cyber",
+      "title": "ENISA supporting NIS2 implementation guidance page",
+      "url": "https://www.enisa.europa.eu/news/supporting-nis2-implementation-through-actionable-guidance",
+      "path": "data\\raw\\dropbox\\regtech_cyber\\enisa-nis2-guidance-news.txt",
+      "bytes": 7395,
+      "line_count": 107,
+      "word_count": 992
+    },
+    {
+      "source_id": "real_regtech_cyber_eba_dora_policy_products",
+      "cluster": "regtech_cyber",
+      "title": "EBA second batch DORA policy products page",
+      "url": "https://eba.europa.eu/publications-and-media/press-releases/esas-published-second-batch-policy-products-under-dora",
+      "path": "data\\raw\\dropbox\\regtech_cyber\\eba-dora-policy-products.txt",
+      "bytes": 7686,
+      "line_count": 178,
+      "word_count": 1096
+    },
+    {
+      "source_id": "real_regtech_cyber_ec_finance_cyber_resilience",
+      "cluster": "regtech_cyber",
+      "title": "European Commission cyber resilience page",
+      "url": "https://finance.ec.europa.eu/digital-finance/cyber-resilience_en?prefLang=el",
+      "path": "data\\raw\\dropbox\\regtech_cyber\\ec-cyber-resilience.txt",
+      "bytes": 4838,
+      "line_count": 74,
+      "word_count": 634
+    },
+    {
+      "source_id": "real_regtech_cyber_enisa_nis2_technical_guidance",
+      "cluster": "regtech_cyber",
+      "title": "ENISA NIS2 technical implementation guidance page",
+      "url": "https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance",
+      "path": "data\\raw\\dropbox\\regtech_cyber\\enisa-nis2-technical-guidance.txt",
+      "bytes": 3914,
+      "line_count": 75,
+      "word_count": 500
+    },
+    {
+      "source_id": "real_regtech_cyber_eba_psd2_repeal_under_dora",
+      "cluster": "regtech_cyber",
+      "title": "EBA repeal of PSD2 major incident reporting under DORA page",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-repeals-guidelines-major-incident-reporting-under-revised-payment-services-directive",
+      "path": "data\\raw\\dropbox\\regtech_cyber\\eba-psd2-repeal-under-dora.txt",
+      "bytes": 3305,
+      "line_count": 41,
+      "word_count": 414
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_fatf_recommendations",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AML/CFT legislative package page",
+      "url": "https://finance.ec.europa.eu/publications/anti-money-laundering-and-countering-financing-terrorism-legislative-package_en",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\ec-aml-cft-legislative-package.txt",
+      "bytes": 3891,
+      "line_count": 49,
+      "word_count": 510
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_fatf_financial_inclusion",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AML/CFT overview page",
+      "url": "https://finance.ec.europa.eu/financial-crime/anti-money-laundering-and-countering-financing-terrorism-overview_en",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\ec-aml-cft-overview.txt",
+      "bytes": 7283,
+      "line_count": 80,
+      "word_count": 1033
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_eba_aml_cft_overview",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Banking Authority AML/CFT page",
+      "url": "https://www.eba.europa.eu/regulation-and-policy/anti-money-laundering-and-countering-financing-terrorism",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\eba-aml-cft-overview.txt",
+      "bytes": 16743,
+      "line_count": 369,
+      "word_count": 2282
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_eba_risk_factors_guidelines",
+      "cluster": "fintech_aml_kyc",
+      "title": "EBA Guidelines on ML/TF risk factors page",
+      "url": "https://www.eba.europa.eu/legacy/regulation-and-policy/regulatory-activities/anti-money-laundering-and-countering-financing-1?version=2021",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\eba-ml-tf-risk-factors.txt",
+      "bytes": 6284,
+      "line_count": 154,
+      "word_count": 816
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_eu_level",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AML/CFT at EU level page",
+      "url": "https://finance.ec.europa.eu/financial-crime/anti-money-laundering-and-countering-financing-terrorism-eu-level_en",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\ec-aml-cft-eu-level.txt",
+      "bytes": 19625,
+      "line_count": 220,
+      "word_count": 2765
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_amld4_acts",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AMLD IV implementing and delegated acts page",
+      "url": "https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/anti-money-laundering-and-terrorist-financing-directive-4_en",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\ec-amld4-implementing-acts.txt",
+      "bytes": 2675,
+      "line_count": 43,
+      "word_count": 332
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_international_level",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AML/CFT international level page",
+      "url": "https://finance.ec.europa.eu/financial-crime/anti-money-laundering-and-countering-financing-terrorism-international-level_en",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\ec-aml-cft-international-level.txt",
+      "bytes": 9381,
+      "line_count": 161,
+      "word_count": 1305
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_stronger_eu_rules",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission stronger EU rules to fight financial crime page",
+      "url": "https://finance.ec.europa.eu/financial-crime/amla/stronger-eu-rules-fight-financial-crime_en",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\ec-stronger-eu-rules-financial-crime.txt",
+      "bytes": 3613,
+      "line_count": 43,
+      "word_count": 479
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_financial_crime_hub",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission financial crime page",
+      "url": "https://finance.ec.europa.eu/financial-crime_en",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\ec-financial-crime-hub.txt",
+      "bytes": 1200,
+      "line_count": 15,
+      "word_count": 124
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_amla_news_2024",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AMLA news page",
+      "url": "https://finance.ec.europa.eu/news/anti-money-laundering-2024-03-15_en",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\ec-amla-news-2024.txt",
+      "bytes": 2987,
+      "line_count": 25,
+      "word_count": 395
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_fiunit",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission Next-Generation FIU.net page",
+      "url": "https://finance.ec.europa.eu/news/next-generation-fiunet-2025-02-04_en",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\ec-next-generation-fiunet.txt",
+      "bytes": 5711,
+      "line_count": 37,
+      "word_count": 769
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_amla_agreement",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission political agreement on AMLA page",
+      "url": "https://finance.ec.europa.eu/news/commission-welcomes-political-agreement-regulation-establish-new-anti-money-laundering-authority-2023-12-13_en",
+      "path": "data\\raw\\dropbox\\fintech_aml_kyc\\ec-amla-political-agreement.txt",
+      "bytes": 2929,
+      "line_count": 17,
+      "word_count": 367
+    },
+    {
+      "source_id": "real_trade_logistics_wto_tfa",
+      "cluster": "trade_logistics",
+      "title": "WTO Agreement on Trade Facilitation legal text",
+      "url": "https://www.wto.org/english/docs_e/legal_e/tfa_e.htm",
+      "path": "data\\raw\\dropbox\\trade_logistics\\wto-trade-facilitation-agreement.txt",
+      "bytes": 94266,
+      "line_count": 726,
+      "word_count": 14137
+    },
+    {
+      "source_id": "real_trade_logistics_eu_taric",
+      "cluster": "trade_logistics",
+      "title": "European Commission TARIC overview",
+      "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/eu-customs-tariff-taric_en",
+      "path": "data\\raw\\dropbox\\trade_logistics\\eu-taric-overview.txt",
+      "bytes": 3430,
+      "line_count": 45,
+      "word_count": 437
+    },
+    {
+      "source_id": "real_insurtech_naic_auto_insurance",
+      "cluster": "insurtech",
+      "title": "NAIC homeowners insurance topic page",
+      "url": "https://content.naic.org/insurance-topics/homeowners-insurance",
+      "path": "data\\raw\\dropbox\\insurtech\\naic-homeowners-insurance.txt",
+      "bytes": 431,
+      "line_count": 11,
+      "word_count": 26
+    },
+    {
+      "source_id": "real_insurtech_naic_credit_scores",
+      "cluster": "insurtech",
+      "title": "NAIC credit-based insurance scores topic page",
+      "url": "https://content.naic.org/insurance-topics/credit-based-insurance-scores",
+      "path": "data\\raw\\dropbox\\insurtech\\naic-credit-based-insurance-scores.txt",
+      "bytes": 13662,
+      "line_count": 322,
+      "word_count": 1793
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_overview",
+      "cluster": "insurtech",
+      "title": "EIOPA Insurance Distribution Directive page",
+      "url": "https://www.eiopa.europa.eu/browse/regulation-and-policy/insurance-distribution-directive-idd_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-idd-overview.txt",
+      "bytes": 5066,
+      "line_count": 58,
+      "word_count": 705
+    },
+    {
+      "source_id": "real_insurtech_eiopa_pog_requirements",
+      "cluster": "insurtech",
+      "title": "EIOPA product oversight and governance requirements page",
+      "url": "https://www.eiopa.europa.eu/rulebook/idd-insurance-distribution-directive/article-2643_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-pog-requirements.txt",
+      "bytes": 5826,
+      "line_count": 71,
+      "word_count": 786
+    },
+    {
+      "source_id": "real_insurtech_eiopa_consumer_trends_2024",
+      "cluster": "insurtech",
+      "title": "EIOPA Consumer Trends Report 2024 page",
+      "url": "https://www.eiopa.europa.eu/publications/consumer-trends-report-2024_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-consumer-trends-2024.txt",
+      "bytes": 1285,
+      "line_count": 36,
+      "word_count": 145
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_third_report_2026",
+      "cluster": "insurtech",
+      "title": "EIOPA third report on the application of the IDD page",
+      "url": "https://www.eiopa.europa.eu/eiopa-publishes-third-report-application-insurance-distribution-directive-2026-03-30_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-idd-third-report-2026.txt",
+      "bytes": 4784,
+      "line_count": 22,
+      "word_count": 611
+    },
+    {
+      "source_id": "real_insurtech_eiopa_sanctions_data",
+      "cluster": "insurtech",
+      "title": "EIOPA sanctions data on insurance distributors page",
+      "url": "https://www.eiopa.europa.eu/tools-and-data/data-sanctions-imposed-insurance-distributors_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-sanctions-data.txt",
+      "bytes": 8024,
+      "line_count": 81,
+      "word_count": 1150
+    },
+    {
+      "source_id": "real_insurtech_eiopa_value_for_money",
+      "cluster": "insurtech",
+      "title": "EIOPA value for money framework page",
+      "url": "https://www.eiopa.europa.eu/eiopa-sets-out-framework-delivering-better-value-money-consumer-centric-way-2021-11-30_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-value-for-money.txt",
+      "bytes": 5287,
+      "line_count": 29,
+      "word_count": 690
+    },
+    {
+      "source_id": "real_insurtech_eiopa_second_idd_report",
+      "cluster": "insurtech",
+      "title": "EIOPA second IDD application report page",
+      "url": "https://www.eiopa.europa.eu/publications/second-idd-application-report-20222023_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-second-idd-report.txt",
+      "bytes": 5420,
+      "line_count": 184,
+      "word_count": 676
+    },
+    {
+      "source_id": "real_insurtech_eiopa_distribution_market_structure",
+      "cluster": "insurtech",
+      "title": "EIOPA insurance distribution market structure page",
+      "url": "https://www.eiopa.europa.eu/data-application-insurance-distribution-directive_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-distribution-market-structure.txt",
+      "bytes": 3433,
+      "line_count": 47,
+      "word_count": 444
+    },
+    {
+      "source_id": "real_insurtech_eiopa_sanctions_report_2023",
+      "cluster": "insurtech",
+      "title": "EIOPA annual sanctions report under IDD page",
+      "url": "https://www.eiopa.europa.eu/eiopa-publishes-annual-report-sanctions-under-insurance-distribution-directive-2023-2025-01-29_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-sanctions-report-2023.txt",
+      "bytes": 3026,
+      "line_count": 20,
+      "word_count": 400
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_first_report",
+      "cluster": "insurtech",
+      "title": "EIOPA first IDD application report page",
+      "url": "https://www.eiopa.europa.eu/eiopa-publishes-report-application-insurance-distribution-directive-2022-01-06_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-first-idd-report.txt",
+      "bytes": 3040,
+      "line_count": 26,
+      "word_count": 390
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_second_report_news",
+      "cluster": "insurtech",
+      "title": "EIOPA second IDD application report news page",
+      "url": "https://www.eiopa.europa.eu/eiopa-publishes-second-report-application-insurance-distribution-directive-idd-2024-01-15_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-second-idd-report-news.txt",
+      "bytes": 3698,
+      "line_count": 26,
+      "word_count": 474
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_survey",
+      "cluster": "insurtech",
+      "title": "EIOPA survey on the application of the IDD page",
+      "url": "https://www.eiopa.europa.eu/consultations/survey-application-insurance-distribution-directive-idd_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-idd-survey.txt",
+      "bytes": 9733,
+      "line_count": 60,
+      "word_count": 1337
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_article_33",
+      "cluster": "insurtech",
+      "title": "EIOPA breaches sanctions and other measures page",
+      "url": "https://www.eiopa.europa.eu/rulebook/idd-insurance-distribution-directive/article-2675_da",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-idd-article-33.txt",
+      "bytes": 4656,
+      "line_count": 42,
+      "word_count": 687
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_qa_2358",
+      "cluster": "insurtech",
+      "title": "EIOPA IDD Q&A 2358 page",
+      "url": "https://www.eiopa.europa.eu/qa-regulation/questions-and-answers-database/2358-pog-arrangement-application-insurance-distribution-activities-meeting-article-13-idd_en",
+      "path": "data\\raw\\dropbox\\insurtech\\eiopa-idd-qa-2358.txt",
+      "bytes": 1604,
+      "line_count": 22,
+      "word_count": 170
+    }
+  ],
+  "failures": [],
+  "sources": [
+    {
+      "source_id": "real_legal_tax_eurlex_transfer_pricing_proposal_2023_529",
+      "cluster": "legal_tax",
+      "title": "European Commission transfer pricing in the EU page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/business-taxation/transfer-pricing-eu_en",
+      "relative_path": "legal_tax/ec-transfer-pricing-in-the-eu.txt"
+    },
+    {
+      "source_id": "real_legal_tax_eurlex_admin_cooperation_2011_16",
+      "cluster": "legal_tax",
+      "title": "European Commission proposal for harmonised transfer pricing rules in the EU",
+      "url": "https://taxation-customs.ec.europa.eu/taxation-1/corporate-taxation/proposal-harmonised-transfer-pricing-rules-eu_en",
+      "relative_path": "legal_tax/ec-proposal-harmonised-transfer-pricing-rules.txt"
+    },
+    {
+      "source_id": "real_legal_tax_dac4_country_by_country_reporting",
+      "cluster": "legal_tax",
+      "title": "European Commission DAC4 country-by-country reporting page",
+      "url": "https://taxation-customs.ec.europa.eu/country-country-reporting_en",
+      "relative_path": "legal_tax/ec-dac4-country-by-country-reporting.txt"
+    },
+    {
+      "source_id": "real_legal_tax_dac_admin_cooperation",
+      "cluster": "legal_tax",
+      "title": "European Commission directive on administrative cooperation page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/tax-co-operation-and-control/administrative-co-operation-and-mutual-assistance/enhanced-administrative-cooperation-field-direct-taxation_en",
+      "relative_path": "legal_tax/ec-directive-administrative-cooperation.txt"
+    },
+    {
+      "source_id": "real_legal_tax_vat_directive",
+      "cluster": "legal_tax",
+      "title": "European Commission VAT Directive page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive_en",
+      "relative_path": "legal_tax/ec-vat-directive.txt"
+    },
+    {
+      "source_id": "real_legal_tax_vat_rates",
+      "cluster": "legal_tax",
+      "title": "European Commission VAT rates page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/vat-rates_en",
+      "relative_path": "legal_tax/ec-vat-rates.txt"
+    },
+    {
+      "source_id": "real_legal_tax_vat_exemptions",
+      "cluster": "legal_tax",
+      "title": "European Commission VAT exemptions page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/vat-exemptions_en",
+      "relative_path": "legal_tax/ec-vat-exemptions.txt"
+    },
+    {
+      "source_id": "real_legal_tax_merger_directive",
+      "cluster": "legal_tax",
+      "title": "European Commission Merger Directive page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/business-taxation/merger-directive_en",
+      "relative_path": "legal_tax/ec-merger-directive.txt"
+    },
+    {
+      "source_id": "real_legal_tax_taxable_transactions",
+      "cluster": "legal_tax",
+      "title": "European Commission taxable transactions page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/taxable-transactions_en",
+      "relative_path": "legal_tax/ec-taxable-transactions.txt"
+    },
+    {
+      "source_id": "real_legal_tax_place_of_taxation",
+      "cluster": "legal_tax",
+      "title": "European Commission place of taxation page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/place-taxation_en",
+      "relative_path": "legal_tax/ec-place-of-taxation.txt"
+    },
+    {
+      "source_id": "real_legal_tax_vat_derogations",
+      "cluster": "legal_tax",
+      "title": "European Commission VAT derogations page",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/vat-derogations_en",
+      "relative_path": "legal_tax/ec-vat-derogations.txt"
+    },
+    {
+      "source_id": "real_regtech_cyber_nis2_directive",
+      "cluster": "regtech_cyber",
+      "title": "European Commission NIS2 directive policy page",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive",
+      "relative_path": "regtech_cyber/nis2-directive-eu-policy.txt"
+    },
+    {
+      "source_id": "real_regtech_cyber_dora_esma_overview",
+      "cluster": "regtech_cyber",
+      "title": "ESMA DORA overview",
+      "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+      "relative_path": "regtech_cyber/dora-esma-overview.txt"
+    },
+    {
+      "source_id": "real_regtech_cyber_enisa_nis2_overview",
+      "cluster": "regtech_cyber",
+      "title": "ENISA NIS2 overview page",
+      "url": "https://www.enisa.europa.eu/topics/state-of-cybersecurity-in-the-eu/cybersecurity-policies/nis-directive-2",
+      "relative_path": "regtech_cyber/enisa-nis2-overview.txt"
+    },
+    {
+      "source_id": "real_regtech_cyber_eba_dora_framework",
+      "cluster": "regtech_cyber",
+      "title": "EBA Digital Operational Resilience Act page",
+      "url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act",
+      "relative_path": "regtech_cyber/eba-dora-framework.txt"
+    },
+    {
+      "source_id": "real_regtech_cyber_eba_dora_oversight",
+      "cluster": "regtech_cyber",
+      "title": "EBA DORA oversight page",
+      "url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/dora-oversight",
+      "relative_path": "regtech_cyber/eba-dora-oversight.txt"
+    },
+    {
+      "source_id": "real_regtech_cyber_eba_dora_reporting_preparation",
+      "cluster": "regtech_cyber",
+      "title": "EBA DORA reporting preparation page",
+      "url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/preparation-dora-application",
+      "relative_path": "regtech_cyber/eba-dora-reporting-preparation.txt"
+    },
+    {
+      "source_id": "real_regtech_cyber_enisa_nis2_guidance_news",
+      "cluster": "regtech_cyber",
+      "title": "ENISA supporting NIS2 implementation guidance page",
+      "url": "https://www.enisa.europa.eu/news/supporting-nis2-implementation-through-actionable-guidance",
+      "relative_path": "regtech_cyber/enisa-nis2-guidance-news.txt"
+    },
+    {
+      "source_id": "real_regtech_cyber_eba_dora_policy_products",
+      "cluster": "regtech_cyber",
+      "title": "EBA second batch DORA policy products page",
+      "url": "https://eba.europa.eu/publications-and-media/press-releases/esas-published-second-batch-policy-products-under-dora",
+      "relative_path": "regtech_cyber/eba-dora-policy-products.txt"
+    },
+    {
+      "source_id": "real_regtech_cyber_ec_finance_cyber_resilience",
+      "cluster": "regtech_cyber",
+      "title": "European Commission cyber resilience page",
+      "url": "https://finance.ec.europa.eu/digital-finance/cyber-resilience_en?prefLang=el",
+      "relative_path": "regtech_cyber/ec-cyber-resilience.txt"
+    },
+    {
+      "source_id": "real_regtech_cyber_enisa_nis2_technical_guidance",
+      "cluster": "regtech_cyber",
+      "title": "ENISA NIS2 technical implementation guidance page",
+      "url": "https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance",
+      "relative_path": "regtech_cyber/enisa-nis2-technical-guidance.txt"
+    },
+    {
+      "source_id": "real_regtech_cyber_eba_psd2_repeal_under_dora",
+      "cluster": "regtech_cyber",
+      "title": "EBA repeal of PSD2 major incident reporting under DORA page",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-repeals-guidelines-major-incident-reporting-under-revised-payment-services-directive",
+      "relative_path": "regtech_cyber/eba-psd2-repeal-under-dora.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_fatf_recommendations",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AML/CFT legislative package page",
+      "url": "https://finance.ec.europa.eu/publications/anti-money-laundering-and-countering-financing-terrorism-legislative-package_en",
+      "relative_path": "fintech_aml_kyc/ec-aml-cft-legislative-package.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_fatf_financial_inclusion",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AML/CFT overview page",
+      "url": "https://finance.ec.europa.eu/financial-crime/anti-money-laundering-and-countering-financing-terrorism-overview_en",
+      "relative_path": "fintech_aml_kyc/ec-aml-cft-overview.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_eba_aml_cft_overview",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Banking Authority AML/CFT page",
+      "url": "https://www.eba.europa.eu/regulation-and-policy/anti-money-laundering-and-countering-financing-terrorism",
+      "relative_path": "fintech_aml_kyc/eba-aml-cft-overview.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_eba_risk_factors_guidelines",
+      "cluster": "fintech_aml_kyc",
+      "title": "EBA Guidelines on ML/TF risk factors page",
+      "url": "https://www.eba.europa.eu/legacy/regulation-and-policy/regulatory-activities/anti-money-laundering-and-countering-financing-1?version=2021",
+      "relative_path": "fintech_aml_kyc/eba-ml-tf-risk-factors.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_eu_level",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AML/CFT at EU level page",
+      "url": "https://finance.ec.europa.eu/financial-crime/anti-money-laundering-and-countering-financing-terrorism-eu-level_en",
+      "relative_path": "fintech_aml_kyc/ec-aml-cft-eu-level.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_amld4_acts",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AMLD IV implementing and delegated acts page",
+      "url": "https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/anti-money-laundering-and-terrorist-financing-directive-4_en",
+      "relative_path": "fintech_aml_kyc/ec-amld4-implementing-acts.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_international_level",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AML/CFT international level page",
+      "url": "https://finance.ec.europa.eu/financial-crime/anti-money-laundering-and-countering-financing-terrorism-international-level_en",
+      "relative_path": "fintech_aml_kyc/ec-aml-cft-international-level.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_stronger_eu_rules",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission stronger EU rules to fight financial crime page",
+      "url": "https://finance.ec.europa.eu/financial-crime/amla/stronger-eu-rules-fight-financial-crime_en",
+      "relative_path": "fintech_aml_kyc/ec-stronger-eu-rules-financial-crime.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_financial_crime_hub",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission financial crime page",
+      "url": "https://finance.ec.europa.eu/financial-crime_en",
+      "relative_path": "fintech_aml_kyc/ec-financial-crime-hub.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_amla_news_2024",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission AMLA news page",
+      "url": "https://finance.ec.europa.eu/news/anti-money-laundering-2024-03-15_en",
+      "relative_path": "fintech_aml_kyc/ec-amla-news-2024.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_fiunit",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission Next-Generation FIU.net page",
+      "url": "https://finance.ec.europa.eu/news/next-generation-fiunet-2025-02-04_en",
+      "relative_path": "fintech_aml_kyc/ec-next-generation-fiunet.txt"
+    },
+    {
+      "source_id": "real_fintech_aml_kyc_amla_agreement",
+      "cluster": "fintech_aml_kyc",
+      "title": "European Commission political agreement on AMLA page",
+      "url": "https://finance.ec.europa.eu/news/commission-welcomes-political-agreement-regulation-establish-new-anti-money-laundering-authority-2023-12-13_en",
+      "relative_path": "fintech_aml_kyc/ec-amla-political-agreement.txt"
+    },
+    {
+      "source_id": "real_trade_logistics_wto_tfa",
+      "cluster": "trade_logistics",
+      "title": "WTO Agreement on Trade Facilitation legal text",
+      "url": "https://www.wto.org/english/docs_e/legal_e/tfa_e.htm",
+      "relative_path": "trade_logistics/wto-trade-facilitation-agreement.txt"
+    },
+    {
+      "source_id": "real_trade_logistics_eu_taric",
+      "cluster": "trade_logistics",
+      "title": "European Commission TARIC overview",
+      "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/eu-customs-tariff-taric_en",
+      "relative_path": "trade_logistics/eu-taric-overview.txt"
+    },
+    {
+      "source_id": "real_insurtech_naic_auto_insurance",
+      "cluster": "insurtech",
+      "title": "NAIC homeowners insurance topic page",
+      "url": "https://content.naic.org/insurance-topics/homeowners-insurance",
+      "relative_path": "insurtech/naic-homeowners-insurance.txt"
+    },
+    {
+      "source_id": "real_insurtech_naic_credit_scores",
+      "cluster": "insurtech",
+      "title": "NAIC credit-based insurance scores topic page",
+      "url": "https://content.naic.org/insurance-topics/credit-based-insurance-scores",
+      "relative_path": "insurtech/naic-credit-based-insurance-scores.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_overview",
+      "cluster": "insurtech",
+      "title": "EIOPA Insurance Distribution Directive page",
+      "url": "https://www.eiopa.europa.eu/browse/regulation-and-policy/insurance-distribution-directive-idd_en",
+      "relative_path": "insurtech/eiopa-idd-overview.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_pog_requirements",
+      "cluster": "insurtech",
+      "title": "EIOPA product oversight and governance requirements page",
+      "url": "https://www.eiopa.europa.eu/rulebook/idd-insurance-distribution-directive/article-2643_en",
+      "relative_path": "insurtech/eiopa-pog-requirements.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_consumer_trends_2024",
+      "cluster": "insurtech",
+      "title": "EIOPA Consumer Trends Report 2024 page",
+      "url": "https://www.eiopa.europa.eu/publications/consumer-trends-report-2024_en",
+      "relative_path": "insurtech/eiopa-consumer-trends-2024.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_third_report_2026",
+      "cluster": "insurtech",
+      "title": "EIOPA third report on the application of the IDD page",
+      "url": "https://www.eiopa.europa.eu/eiopa-publishes-third-report-application-insurance-distribution-directive-2026-03-30_en",
+      "relative_path": "insurtech/eiopa-idd-third-report-2026.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_sanctions_data",
+      "cluster": "insurtech",
+      "title": "EIOPA sanctions data on insurance distributors page",
+      "url": "https://www.eiopa.europa.eu/tools-and-data/data-sanctions-imposed-insurance-distributors_en",
+      "relative_path": "insurtech/eiopa-sanctions-data.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_value_for_money",
+      "cluster": "insurtech",
+      "title": "EIOPA value for money framework page",
+      "url": "https://www.eiopa.europa.eu/eiopa-sets-out-framework-delivering-better-value-money-consumer-centric-way-2021-11-30_en",
+      "relative_path": "insurtech/eiopa-value-for-money.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_second_idd_report",
+      "cluster": "insurtech",
+      "title": "EIOPA second IDD application report page",
+      "url": "https://www.eiopa.europa.eu/publications/second-idd-application-report-20222023_en",
+      "relative_path": "insurtech/eiopa-second-idd-report.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_distribution_market_structure",
+      "cluster": "insurtech",
+      "title": "EIOPA insurance distribution market structure page",
+      "url": "https://www.eiopa.europa.eu/data-application-insurance-distribution-directive_en",
+      "relative_path": "insurtech/eiopa-distribution-market-structure.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_sanctions_report_2023",
+      "cluster": "insurtech",
+      "title": "EIOPA annual sanctions report under IDD page",
+      "url": "https://www.eiopa.europa.eu/eiopa-publishes-annual-report-sanctions-under-insurance-distribution-directive-2023-2025-01-29_en",
+      "relative_path": "insurtech/eiopa-sanctions-report-2023.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_first_report",
+      "cluster": "insurtech",
+      "title": "EIOPA first IDD application report page",
+      "url": "https://www.eiopa.europa.eu/eiopa-publishes-report-application-insurance-distribution-directive-2022-01-06_en",
+      "relative_path": "insurtech/eiopa-first-idd-report.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_second_report_news",
+      "cluster": "insurtech",
+      "title": "EIOPA second IDD application report news page",
+      "url": "https://www.eiopa.europa.eu/eiopa-publishes-second-report-application-insurance-distribution-directive-idd-2024-01-15_en",
+      "relative_path": "insurtech/eiopa-second-idd-report-news.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_survey",
+      "cluster": "insurtech",
+      "title": "EIOPA survey on the application of the IDD page",
+      "url": "https://www.eiopa.europa.eu/consultations/survey-application-insurance-distribution-directive-idd_en",
+      "relative_path": "insurtech/eiopa-idd-survey.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_article_33",
+      "cluster": "insurtech",
+      "title": "EIOPA breaches sanctions and other measures page",
+      "url": "https://www.eiopa.europa.eu/rulebook/idd-insurance-distribution-directive/article-2675_da",
+      "relative_path": "insurtech/eiopa-idd-article-33.txt"
+    },
+    {
+      "source_id": "real_insurtech_eiopa_idd_qa_2358",
+      "cluster": "insurtech",
+      "title": "EIOPA IDD Q&A 2358 page",
+      "url": "https://www.eiopa.europa.eu/qa-regulation/questions-and-answers-database/2358-pog-arrangement-application-insurance-distribution-activities-meeting-article-13-idd_en",
+      "relative_path": "insurtech/eiopa-idd-qa-2358.txt"
+    }
+  ]
+}

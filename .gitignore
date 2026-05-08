@@ -1,0 +1,10 @@
+node_modules/
+out/
+*.vsix
+.codex-loop/
+log.txt
+/agent-state.json
+/tasks.json
+!.vscode/tasks.json
+!examples/pilot-workspace/tasks.json
+distribution/

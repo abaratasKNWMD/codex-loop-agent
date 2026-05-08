@@ -1,0 +1,250 @@
+{
+  "generatedAtUtc": "2026-05-08T11:40:26.376Z",
+  "bundleName": "pilot-extension",
+  "rootReadme": "README.md",
+  "quickstart": "PILOT_QUICKSTART.md",
+  "extensionEntry": "src/extension.ts",
+  "exampleWorkspace": "examples/pilot-workspace",
+  "files": [
+    {
+      "path": ".gitignore",
+      "source": ".gitignore",
+      "sizeBytes": 148,
+      "sha256": "db50d58f62352652d2e611144522a7a717ca0644c8ae09d9d1563a0f37773468"
+    },
+    {
+      "path": ".vscodeignore",
+      "source": ".vscodeignore",
+      "sizeBytes": 256,
+      "sha256": "b2f04211411b799d7c74635861ca83ce0f2df5c4205d078959265f2edde2a04f"
+    },
+    {
+      "path": ".vscode/launch.json",
+      "source": ".vscode/launch.json",
+      "sizeBytes": 342,
+      "sha256": "7a6e6579fc8ae5faa3f943120e1e161ff243fed60babf5b11d5fdae3de4dc132"
+    },
+    {
+      "path": ".vscode/tasks.json",
+      "source": ".vscode/tasks.json",
+      "sizeBytes": 306,
+      "sha256": "a2cc2dcf1f52318b4c13386e114d4abd363df59cdda23bfaa806e9725793af49"
+    },
+    {
+      "path": "package.json",
+      "source": "package.json",
+      "sizeBytes": 39426,
+      "sha256": "19d887d42237a10577757eca9b851fa90f4dfe1014ff003a6d76af39135aaa95"
+    },
+    {
+      "path": "package-lock.json",
+      "source": "package-lock.json",
+      "sizeBytes": 1896,
+      "sha256": "809f548c59359ad8ad4afb4836cc73b069bc913d5fec5e65acee163caaeb60c1"
+    },
+    {
+      "path": "tsconfig.json",
+      "source": "tsconfig.json",
+      "sizeBytes": 348,
+      "sha256": "f1bf57503892de7be35a20a6b4a57ea9e6e2c6a9904f3931d7d9888b79ff287e"
+    },
+    {
+      "path": "LICENSE",
+      "source": "LICENSE",
+      "sizeBytes": 1086,
+      "sha256": "1893d12b4b43661efde18ed6ff5917622925176c2038801a8bfc29b643b5093c"
+    },
+    {
+      "path": "SECURITY.md",
+      "source": "SECURITY.md",
+      "sizeBytes": 633,
+      "sha256": "bdd62e80f8848987392a9ff8dfb737e10bbf4f16cab17e25fb38c2f05f0b0cf7"
+    },
+    {
+      "path": "GITHUB_RELEASE_CHECKLIST.md",
+      "source": "GITHUB_RELEASE_CHECKLIST.md",
+      "sizeBytes": 1500,
+      "sha256": "25a67d7edfa72fbd9a0c78da9132750041b1ff8e1ff0b1af75003f2265e84623"
+    },
+    {
+      "path": "README.md",
+      "source": "README.md",
+      "sizeBytes": 36943,
+      "sha256": "3551b12497c17129b1d7ea91ee9e265a9e2cde45153d08f4c74ce8c4ae5c8ea5"
+    },
+    {
+      "path": "PILOT_QUICKSTART.md",
+      "source": "PILOT_QUICKSTART.md",
+      "sizeBytes": 3474,
+      "sha256": "c246187c5794d00ec029bdbbc9d85c7a2559111f920f17a0c60a274903d24274"
+    },
+    {
+      "path": "AGENTS_IN_EXTENSION.md",
+      "source": "AGENTS_IN_EXTENSION.md",
+      "sizeBytes": 2906,
+      "sha256": "5a80c297d4f4dbc5f784ec9f8db24f675da7b65213f44a4a1d702a01dea64fb3"
+    },
+    {
+      "path": "AGENTIC_ORG_GRAPH.md",
+      "source": "AGENTIC_ORG_GRAPH.md",
+      "sizeBytes": 14011,
+      "sha256": "7755adc2373c955b3789d6ce3e72110df6a611a26e85b1907ace4c260993df7f"
+    },
+    {
+      "path": "AGENTIC_ORG_GRAPH.json",
+      "source": "AGENTIC_ORG_GRAPH.json",
+      "sizeBytes": 6081,
+      "sha256": "b75c896b2958b657c87d428a9b7cc38b57927e07b2e6d386d8c649df103e32fa"
+    },
+    {
+      "path": "AGENTIC_SYSTEM_AUDIT.md",
+      "source": "AGENTIC_SYSTEM_AUDIT.md",
+      "sizeBytes": 12172,
+      "sha256": "a72f8e06be4ff2d7436913f7ad8495bcc706abb5ecbc621cfc50919c0fb3cbd7"
+    },
+    {
+      "path": "RUNTIME_FAILURE_AUDIT.md",
+      "source": "RUNTIME_FAILURE_AUDIT.md",
+      "sizeBytes": 5295,
+      "sha256": "2eac6858aa910ac57e093bb7750a6dc3e90efc4106d3e89864c5cad082f1936a"
+    },
+    {
+      "path": "evidencias/README.md",
+      "source": "evidencias/README.md",
+      "sizeBytes": 2426,
+      "sha256": "e7e663aa66c605599823324c69d763278a3f7f61a491647873bcd6fe135e3de3"
+    },
+    {
+      "path": "evidencias/PILOT_EXPERIENCE.md",
+      "source": "evidencias/PILOT_EXPERIENCE.md",
+      "sizeBytes": 4900,
+      "sha256": "6b008d65fead42ea099d45ea6a451dcbbb43e475bb9b1178e6740caefc520f38"
+    },
+    {
+      "path": "tasks.example.json",
+      "source": "tasks.example.json",
+      "sizeBytes": 289,
+      "sha256": "d993c7f63d09a5c63b962e4e879bdce2487d82e75d78e3f00b98c85146046246"
+    },
+    {
+      "path": "src/extension.ts",
+      "source": "src/extension.ts",
+      "sizeBytes": 477578,
+      "sha256": "a56543259137c08a52494d79ab1cd4bbe01f055d38cd9b063e0f5f8f29ff7011"
+    },
+    {
+      "path": "scripts/prepare-pilot-bundle.mjs",
+      "source": "scripts/prepare-pilot-bundle.mjs",
+      "sizeBytes": 4349,
+      "sha256": "f1776578181fb1108a82c3f85fbc29f73e5535e5057e2df40c0b8e33e0225488"
+    },
+    {
+      "path": "scripts/zip-pilot-bundle.ps1",
+      "source": "scripts/zip-pilot-bundle.ps1",
+      "sizeBytes": 494,
+      "sha256": "18a6e254847f926f63b70fefbaad509e40c5dca2b58a74188d66cf8a1ef30279"
+    },
+    {
+      "path": "examples/pilot-workspace/README.md",
+      "source": "examples/pilot-workspace/README.md",
+      "sizeBytes": 658,
+      "sha256": "beea786fd924c9765fa82d3975eca1ee33c2fabede5c826ecb0d0480ee04ee0d"
+    },
+    {
+      "path": "examples/pilot-workspace/tasks.json",
+      "source": "examples/pilot-workspace/tasks.json",
+      "sizeBytes": 806,
+      "sha256": "7189d141d71b00c1a2309ea44970dfc0ccbe6cc97a2cf7342e805c3563303bc9"
+    },
+    {
+      "path": "examples/pilot-workspace/factory-prompt.md",
+      "source": "examples/pilot-workspace/factory-prompt.md",
+      "sizeBytes": 605,
+      "sha256": "f0bee9bdf15a744f71c9841bb48869323809444feb544c68448a1bc62af38e9a"
+    },
+    {
+      "path": "examples/pilot-workspace/agent-state.json",
+      "source": "examples/pilot-workspace/agent-state.json",
+      "sizeBytes": 42,
+      "sha256": "7d4ec1dedbae6d035603a44523e1e399ca5537fc8f9d331822f8ba57d8565d3b"
+    },
+    {
+      "path": "examples/pilot-workspace/.vscode/settings.json",
+      "source": "examples/pilot-workspace/.vscode/settings.json",
+      "sizeBytes": 424,
+      "sha256": "84ff4456a649892f51662ceb092bd928e8c82b0abb0d8a02dbcbc91ca627a256"
+    },
+    {
+      "path": "evidencias/raw/synthetic-tasks.json",
+      "source": "synthetic/tasks.json",
+      "sizeBytes": 9176,
+      "sha256": "aa9417f937d755b158cc37dae6007e0f0e9687c0620529f38f464a3cc79845df"
+    },
+    {
+      "path": "evidencias/raw/synthetic-agent-state.json",
+      "source": "synthetic/agent-state.json",
+      "sizeBytes": 26526,
+      "sha256": "7c909f7ea2b38465a52b5bdb797e7d9dee9618a4e9597af61cddaca104ad1633"
+    },
+    {
+      "path": "evidencias/raw/synthetic-agent.log",
+      "source": "synthetic/agent.log",
+      "sizeBytes": 125590,
+      "sha256": "40c374c3fcc1a8c0e2297b35294a84a2469ae15155a17430e3bebde4946d711c"
+    },
+    {
+      "path": "evidencias/raw/synthetic-preflight-report.md",
+      "source": "synthetic/.codex-loop/factory/preflight-report.md",
+      "sizeBytes": 13993,
+      "sha256": "73195ff33b5d9c4c0eb32273c45563e0cf4126cf72be34f307d479a05c2eac80"
+    },
+    {
+      "path": "evidencias/raw/synthetic-factory-scorecard.md",
+      "source": "synthetic/.codex-loop/factory/factory-scorecard.md",
+      "sizeBytes": 11172,
+      "sha256": "7879e4c250e3be17c414242d99f03b373b02572662d26aabff943499f69a85db"
+    },
+    {
+      "path": "evidencias/raw/synthetic-runtime-risk-report.md",
+      "source": "synthetic/.codex-loop/factory/runtime-risk-report.md",
+      "sizeBytes": 4170,
+      "sha256": "14b2dea8b3f403127be3a31b8a1f81c433efe9317eb1bf4f5ec7c6f81610c127"
+    },
+    {
+      "path": "evidencias/raw/synthetic-policy-safe-brief.md",
+      "source": "synthetic/.codex-loop/factory/policy-safe-brief.md",
+      "sizeBytes": 6218,
+      "sha256": "e56995f146ffb204ba3c2396087e16c8b24944dc7ceff6eeea3b7bdac6741e21"
+    },
+    {
+      "path": "evidencias/raw/synthetic-status-report.json",
+      "source": "synthetic/output/reports/status_report.json",
+      "sizeBytes": 17151,
+      "sha256": "64f3e76452c7ffcc391e023e33a3f6c9bfbf0695fd7e522874a14996f0ed4288"
+    },
+    {
+      "path": "evidencias/raw/synthetic-export-report.json",
+      "source": "synthetic/output/reports/export_report.json",
+      "sizeBytes": 6654,
+      "sha256": "643762e61b6b0b5aee988248dda8d4f3757faef0b0f9f5a6391e731b837822b8"
+    },
+    {
+      "path": "evidencias/raw/synthetic-export-public-only-report.json",
+      "source": "synthetic/output/reports/export_public_only_report.json",
+      "sizeBytes": 6976,
+      "sha256": "32046e785501095ab98db4e3ccae5f3a6bdb81cddb104b4d85707e3b673f864d"
+    },
+    {
+      "path": "evidencias/raw/synthetic-public-source-fetch-report.json",
+      "source": "synthetic/output/reports/public_source_fetch_report.json",
+      "sizeBytes": 42137,
+      "sha256": "5d6c76a54c8ebd603fb69e7fce7966186e18a8c3c78cd648e023883e2879aeef"
+    },
+    {
+      "path": "evidencias/raw/synthetic-wave-runner-report.json",
+      "source": "synthetic/output/reports/wave_runner_report.json",
+      "sizeBytes": 405003,
+      "sha256": "f15398e53eccf40150f6a46ead71cc1bfa379e0f58d9e4b6c6a2f1d7120f7bc3"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "version": "2026-04-29",
+  "agentCount": 108,
+  "principle": "Evidence beats narrative. Major decisions require owner, reviewer, adversarial critic and artifact evidence.",
+  "layers": [
+    "Human Intent",
+    "Orchestrator",
+    "Executive Council",
+    "Department Leads",
+    "Worker Cells",
+    "Validation Tribunals",
+    "Supervisor Guard",
+    "Forever Governor",
+    "Pixel Ops",
+    "Parallel Scheduler"
+  ],
+  "departments": [
+    { "id": "EXE", "name": "Executive Core", "count": 9, "room": "Control Room" },
+    { "id": "PRD", "name": "Product And Market", "count": 9, "room": "Research Room" },
+    { "id": "RND", "name": "Research And GitHub Intel", "count": 9, "room": "Research Room" },
+    { "id": "ARC", "name": "Architecture And Platform", "count": 9, "room": "Planning Room" },
+    { "id": "WEB", "name": "Frontend UI And Creative Engineering", "count": 9, "room": "Build Floor" },
+    { "id": "ENG", "name": "Backend Data And AI Engineering", "count": 9, "room": "Build Floor" },
+    { "id": "QA", "name": "QA And Test Automation", "count": 9, "room": "QA Lab" },
+    { "id": "SEC", "name": "Security Privacy And Legal Risk", "count": 9, "room": "Security Room" },
+    { "id": "OPS", "name": "DevOps Release And Packaging", "count": 9, "room": "Release Bay" },
+    { "id": "GRO", "name": "Growth SEO Content And Sales", "count": 9, "room": "Board Room" },
+    { "id": "CRT", "name": "Creative Studio", "count": 9, "room": "Creative Studio" },
+    { "id": "SUP", "name": "Supervisor Critics And Governance", "count": 9, "room": "Control Room" }
+  ],
+  "majorEdges": [
+    { "from": "Human Intent", "to": "Orchestrator", "trigger": "user selects mode", "artifact": "settings/preset", "failureMode": "wrong mission" },
+    { "from": "Orchestrator", "to": "Factory Protocol", "trigger": "factory start", "artifact": "factory-operating-system.md", "failureMode": "undefined operating rules" },
+    { "from": "Factory Protocol", "to": "Market/Product Research", "trigger": "needs ideas", "artifact": "ideas.json", "failureMode": "weak market signal" },
+    { "from": "Market/Product Research", "to": "GitHub Scout", "trigger": "technical uncertainty", "artifact": "github-scout.json", "failureMode": "unlicensed reuse" },
+    { "from": "GitHub Scout", "to": "Task Synthesizer", "trigger": "research complete", "artifact": "tasks.json", "failureMode": "tasks too broad" },
+    { "from": "Task Synthesizer", "to": "Build Loop", "trigger": "next task", "artifact": "changed files", "failureMode": "no real implementation" },
+    { "from": "Build Loop", "to": "Verification Loop", "trigger": "task complete", "artifact": "verification logs", "failureMode": "untested code" },
+    { "from": "Verification Loop", "to": "Repair Loop", "trigger": "failed command", "artifact": "repair run", "failureMode": "patch masks failure" },
+    { "from": "Verification Loop", "to": "QA/Security Loop", "trigger": "verification success", "artifact": "audit reports", "failureMode": "compile-only success" },
+    { "from": "QA/Security Loop", "to": "Final Review", "trigger": "queue exhausted", "artifact": "review output", "failureMode": "missing frontier evidence" },
+    { "from": "Final Review", "to": "Completion Planner", "trigger": "frontier review complete", "artifact": "completion-decision.json", "failureMode": "premature done" },
+    { "from": "Completion Planner", "to": "Supervisor Guard", "trigger": "done/blocked/empty continue", "artifact": "supervisor-decision.json", "failureMode": "self deception" },
+    { "from": "Supervisor Guard", "to": "Task Synthesizer", "trigger": "appendTasks/restartSamePreset", "artifact": "tasks.json appended", "failureMode": "infinite low-value loop" },
+    { "from": "Task Synthesizer", "to": "Parallel Scheduler", "trigger": "disjoint tasks with Files ownership", "artifact": "parallel batch", "failureMode": "unsafe concurrent writes" },
+    { "from": "Parallel Scheduler", "to": "Worker Sandboxes", "trigger": "batch start", "artifact": "isolated workspace copies or git worktrees", "failureMode": "stale context" },
+    { "from": "Worker Sandboxes", "to": "Parallel Integrator", "trigger": "worker complete", "artifact": "changed files", "failureMode": "file conflict" },
+    { "from": "Parallel Integrator", "to": "Verification Loop", "trigger": "batch integrated", "artifact": "root verification logs", "failureMode": "integration breakage" },
+    { "from": "Supervisor Guard", "to": "Done", "trigger": "acceptStop", "artifact": "evidence ledger", "failureMode": "false pass" },
+    { "from": "Supervisor Guard", "to": "Human Block", "trigger": "external dependency", "artifact": "blocker note", "failureMode": "waiting forever" }
+  ],
+  "decisionQuorums": [
+    {
+      "decision": "architecture-lock",
+      "owner": "ARC-09",
+      "reviewers": ["ENG-09", "SEC-01", "QA-01"],
+      "evidence": ["architecture.md", "manifests", "risk notes"]
+    },
+    {
+      "decision": "task-complete",
+      "owner": "assigned-worker",
+      "reviewers": ["QA-09", "SEC-09"],
+      "evidence": ["changed files", "verification logs", "audit status"]
+    },
+    {
+      "decision": "release-ready",
+      "owner": "OPS-09",
+      "reviewers": ["QA-09", "SEC-09", "PRD-09", "SUP-09"],
+      "evidence": ["build logs", "tests", "README", "env.example", "demo script"]
+    },
+    {
+      "decision": "forever-restart",
+      "owner": "SUP-03",
+      "reviewers": ["SUP-02", "SUP-04", "EXE-01"],
+      "evidence": ["completion-decision.json", "supervisor-decision.json", "frontier gaps"]
+    }
+  ],
+  "loops": [
+    "build -> verify -> repair -> verify",
+    "qa -> security -> department council -> verify",
+    "frontier review -> completion planner -> supervisor guard",
+    "bad stop -> restartSamePreset -> append tasks -> continue",
+    "select disjoint tasks -> isolated workers -> integrate -> verify -> repair"
+  ],
+  "hardStopOnlyWhen": [
+    "manual Stop requested",
+    "Codex/VSCode/host unavailable",
+    "external credential/domain/payment/human decision required",
+    "supervisor accepts stop with artifact evidence"
+  ]
+}

@@ -1,0 +1,5 @@
+[
+  "Room: Pilot Onboarding | Concurrency: serial | Files: README.md | DoD: crea o actualiza un README corto que explique el objetivo del workspace de prueba, cómo ejecutar la cola y dónde mirar si falla. Verify: el archivo existe y es legible. Risk: low | Frontier: docs-local",
+  "Room: Smoke Build | Concurrency: serial | Files: app/index.html, app/styles.css | DoD: crea una mini landing estática con título, texto y un botón visualmente correcto. Verify: los archivos existen y el HTML referencia el CSS. Risk: low | Frontier: static-ui",
+  "Room: Sanity Check | Concurrency: serial | Files: notes/verification.md | DoD: deja una nota de verificación con los pasos realizados y cualquier bloqueo encontrado. Verify: el archivo existe y resume el resultado. Risk: low | Frontier: local-report"
+]

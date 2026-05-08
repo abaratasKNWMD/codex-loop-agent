@@ -1,0 +1,196 @@
+{
+  "exported_records": 1104,
+  "jsonl_path": "output/dataset/high_fidelity_legal_reasoning_public_only.jsonl",
+  "strip_trace": false,
+  "max_per_cluster": 0,
+  "clusters": [
+    "fintech_aml_kyc",
+    "insurtech",
+    "legal_tax",
+    "regtech_cyber",
+    "trade_logistics"
+  ],
+  "cluster_shards": [
+    {
+      "cluster": "fintech_aml_kyc",
+      "records": 228,
+      "jsonl_path": "output/dataset/by_cluster_public_only/fintech_aml_kyc.jsonl",
+      "line_count": 228,
+      "record_count_matches_lines": true,
+      "byte_size": 607837,
+      "checksum_algorithm": "sha256",
+      "sha256": "1fc71bb25ab0ea674fc71c2aa8cb764bf0806468774b6bf1997bc8334cc6563a",
+      "generated_at": "2026-05-04T10:33:59.808673+00:00"
+    },
+    {
+      "cluster": "insurtech",
+      "records": 234,
+      "jsonl_path": "output/dataset/by_cluster_public_only/insurtech.jsonl",
+      "line_count": 234,
+      "record_count_matches_lines": true,
+      "byte_size": 613273,
+      "checksum_algorithm": "sha256",
+      "sha256": "9736f284aa9d85d840384104c62bad918e846aef01240f404e5ee0edb4a16ab9",
+      "generated_at": "2026-05-04T10:33:59.808673+00:00"
+    },
+    {
+      "cluster": "legal_tax",
+      "records": 204,
+      "jsonl_path": "output/dataset/by_cluster_public_only/legal_tax.jsonl",
+      "line_count": 204,
+      "record_count_matches_lines": true,
+      "byte_size": 520886,
+      "checksum_algorithm": "sha256",
+      "sha256": "f34cd4a4af19fc544956956e4217de8b0bd0b897550f8d745fbcc78aac75e8e0",
+      "generated_at": "2026-05-04T10:33:59.808673+00:00"
+    },
+    {
+      "cluster": "regtech_cyber",
+      "records": 186,
+      "jsonl_path": "output/dataset/by_cluster_public_only/regtech_cyber.jsonl",
+      "line_count": 186,
+      "record_count_matches_lines": true,
+      "byte_size": 517147,
+      "checksum_algorithm": "sha256",
+      "sha256": "6968144f0ee64105370fda586051f98a4ca3d6fbaed42c01bf91f67873bdf43b",
+      "generated_at": "2026-05-04T10:33:59.808673+00:00"
+    },
+    {
+      "cluster": "trade_logistics",
+      "records": 252,
+      "jsonl_path": "output/dataset/by_cluster_public_only/trade_logistics.jsonl",
+      "line_count": 252,
+      "record_count_matches_lines": true,
+      "byte_size": 622762,
+      "checksum_algorithm": "sha256",
+      "sha256": "d92c9bf178d07dc4b4cc9f77effa36b35d8d6fea11b4d86eecfabf9f43479098",
+      "generated_at": "2026-05-04T10:33:59.808673+00:00"
+    }
+  ],
+  "generated_at": "2026-05-04T10:33:59.808673+00:00",
+  "requested_format": "parquet",
+  "manifest": {
+    "schema_version": 1,
+    "generated_at": "2026-05-04T10:33:59.808673+00:00",
+    "checksum_algorithm": "sha256",
+    "global_dataset": {
+      "artifact": "global_dataset",
+      "format": "jsonl",
+      "path": "output/dataset/high_fidelity_legal_reasoning_public_only.jsonl",
+      "record_count": 1104,
+      "line_count": 1104,
+      "record_count_matches_lines": true,
+      "clusters": [
+        "fintech_aml_kyc",
+        "insurtech",
+        "legal_tax",
+        "regtech_cyber",
+        "trade_logistics"
+      ],
+      "byte_size": 2881905,
+      "checksum_algorithm": "sha256",
+      "sha256": "aedb961dc6d634eec51ae4e83a7aeed5abd32437b37268c4de7b659c9c01a312",
+      "generated_at": "2026-05-04T10:33:59.808673+00:00"
+    },
+    "shards": [
+      {
+        "artifact": "cluster_shard",
+        "format": "jsonl",
+        "path": "output/dataset/by_cluster_public_only/fintech_aml_kyc.jsonl",
+        "record_count": 228,
+        "line_count": 228,
+        "record_count_matches_lines": true,
+        "clusters": [
+          "fintech_aml_kyc"
+        ],
+        "byte_size": 607837,
+        "checksum_algorithm": "sha256",
+        "sha256": "1fc71bb25ab0ea674fc71c2aa8cb764bf0806468774b6bf1997bc8334cc6563a",
+        "generated_at": "2026-05-04T10:33:59.808673+00:00"
+      },
+      {
+        "artifact": "cluster_shard",
+        "format": "jsonl",
+        "path": "output/dataset/by_cluster_public_only/insurtech.jsonl",
+        "record_count": 234,
+        "line_count": 234,
+        "record_count_matches_lines": true,
+        "clusters": [
+          "insurtech"
+        ],
+        "byte_size": 613273,
+        "checksum_algorithm": "sha256",
+        "sha256": "9736f284aa9d85d840384104c62bad918e846aef01240f404e5ee0edb4a16ab9",
+        "generated_at": "2026-05-04T10:33:59.808673+00:00"
+      },
+      {
+        "artifact": "cluster_shard",
+        "format": "jsonl",
+        "path": "output/dataset/by_cluster_public_only/legal_tax.jsonl",
+        "record_count": 204,
+        "line_count": 204,
+        "record_count_matches_lines": true,
+        "clusters": [
+          "legal_tax"
+        ],
+        "byte_size": 520886,
+        "checksum_algorithm": "sha256",
+        "sha256": "f34cd4a4af19fc544956956e4217de8b0bd0b897550f8d745fbcc78aac75e8e0",
+        "generated_at": "2026-05-04T10:33:59.808673+00:00"
+      },
+      {
+        "artifact": "cluster_shard",
+        "format": "jsonl",
+        "path": "output/dataset/by_cluster_public_only/regtech_cyber.jsonl",
+        "record_count": 186,
+        "line_count": 186,
+        "record_count_matches_lines": true,
+        "clusters": [
+          "regtech_cyber"
+        ],
+        "byte_size": 517147,
+        "checksum_algorithm": "sha256",
+        "sha256": "6968144f0ee64105370fda586051f98a4ca3d6fbaed42c01bf91f67873bdf43b",
+        "generated_at": "2026-05-04T10:33:59.808673+00:00"
+      },
+      {
+        "artifact": "cluster_shard",
+        "format": "jsonl",
+        "path": "output/dataset/by_cluster_public_only/trade_logistics.jsonl",
+        "record_count": 252,
+        "line_count": 252,
+        "record_count_matches_lines": true,
+        "clusters": [
+          "trade_logistics"
+        ],
+        "byte_size": 622762,
+        "checksum_algorithm": "sha256",
+        "sha256": "d92c9bf178d07dc4b4cc9f77effa36b35d8d6fea11b4d86eecfabf9f43479098",
+        "generated_at": "2026-05-04T10:33:59.808673+00:00"
+      }
+    ],
+    "totals": {
+      "record_count": 1104,
+      "cluster_count": 5,
+      "shard_count": 5,
+      "shard_record_count": 1104,
+      "record_count_matches_shards": true,
+      "all_record_counts_match_lines": true,
+      "clusters": [
+        "fintech_aml_kyc",
+        "insurtech",
+        "legal_tax",
+        "regtech_cyber",
+        "trade_logistics"
+      ]
+    },
+    "inventory_sha256": "3438f0832b08231656e4a00615f1f84659074fcaf25384763a40131e56d6c760"
+  },
+  "parquet_status": "written",
+  "parquet_path": "output/dataset/high_fidelity_legal_reasoning_public_only.parquet",
+  "snapshot": {
+    "snapshot_root": "output/snapshots/public_only/public-only-20260504T103358Z",
+    "snapshot_manifest_path": "output/snapshots/public_only/public-only-20260504T103358Z/snapshot_manifest.json",
+    "snapshot_label": "public-only-20260504T103358Z"
+  }
+}

@@ -1,0 +1,4 @@
+[
+  "Crea una pagina HTML estatica llamada index.html con una interfaz minimalista para un panel financiero y un archivo styles.css asociado.",
+  "Crea una utilidad TypeScript en src/formatCurrency.ts que formatee importes EUR y USD, con tests de ejemplo en src/formatCurrency.test.ts."
+]

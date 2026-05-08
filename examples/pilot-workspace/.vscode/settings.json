@@ -1,0 +1,12 @@
+{
+  "codexLoop.transport": "codexCli",
+  "codexLoop.codexApprovalPolicy": "never",
+  "codexLoop.codexSandbox": "workspace-write",
+  "codexLoop.factoryPreset": "freePrompt",
+  "codexLoop.factoryFreePromptFile": "factory-prompt.md",
+  "codexLoop.parallelWorkers": 2,
+  "codexLoop.browserQaEnabled": false,
+  "codexLoop.packagingEnabled": false,
+  "codexLoop.seoContentEnabled": false,
+  "codexLoop.showOutputOnStart": false
+}

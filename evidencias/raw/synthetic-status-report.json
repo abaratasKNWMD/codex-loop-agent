@@ -1,0 +1,609 @@
+{
+  "generated_at": "2026-05-05T19:58:43.448684+00:00",
+  "project_name": "synthetic-legal-reasoning-factory",
+  "target_cycle_hours": 144,
+  "quality_floor": 0.86,
+  "operational_contract": {
+    "logical_agent_model": "virtual_stage_slots_from_agents_map",
+    "logical_agents_total": 107,
+    "logical_agents_by_stage": {
+      "extract_norms": 24,
+      "build_case": 20,
+      "draft_reasoning": 28,
+      "critique": 16,
+      "validate": 12,
+      "export_record": 7
+    },
+    "agent_roster_source": "state/agent_roster.json",
+    "real_worker_model": "external_workers_or_simulate_consume_queue_pending_and_write_queue_completed",
+    "extension_task_queue": "tasks_json_controls_engineering_microtasks_not_broker_jobs",
+    "agents_cli_parameter": "plan --agents is report-only compatibility; roster comes from config agents or state/agent_roster.json",
+    "status_command": "reports broker state and effective roster source; does not create state/agent_roster.json",
+    "recommended_real_workers": "serial for control-room extension tasks; 4-8 broker consumers only with supervisor guard and distinct envelopes",
+    "startup_modes": {
+      "prompt_libre": "prepare backlog, run broker commands, or maintain synthetic workspace; does not auto-consume queue/pending",
+      "ejecutar_solo_tasks_json": "execute declared microtasks from tasks.json; broker production still uses dispatch, workers or simulate, and collect",
+      "smoke_offline": "use simulate after dispatch when no real workers are connected"
+    },
+    "broker_capacity": {
+      "dispatch_batch_size": 100,
+      "simulate_batch_size": 100,
+      "dispatch_throughput_per_hour": null,
+      "simulate_throughput_per_hour": null,
+      "wave_window_minutes": 60
+    },
+    "retry_policy": {
+      "enabled": true,
+      "strategy": "exponential_backoff_with_stable_jitter",
+      "max_attempts": 3,
+      "base_delay_seconds": 60.0,
+      "max_delay_seconds": 3600.0,
+      "multiplier": 2.0,
+      "jitter_ratio": 0.25,
+      "applies_to": [
+        "dispatch",
+        "collect",
+        "real_workers"
+      ],
+      "state_field": "jobs.notes.retry",
+      "clock": "utc_iso8601"
+    },
+    "self_correction": {
+      "enabled": true,
+      "max_feedback_items": 5,
+      "store_retry_evidence": true
+    }
+  },
+  "retry_policy": {
+    "enabled": true,
+    "strategy": "exponential_backoff_with_stable_jitter",
+    "max_attempts": 3,
+    "base_delay_seconds": 60.0,
+    "max_delay_seconds": 3600.0,
+    "multiplier": 2.0,
+    "jitter_ratio": 0.25,
+    "applies_to": [
+      "dispatch",
+      "collect",
+      "real_workers"
+    ],
+    "state_field": "jobs.notes.retry",
+    "clock": "utc_iso8601"
+  },
+  "retry_queue": {
+    "policy": {
+      "enabled": true,
+      "strategy": "exponential_backoff_with_stable_jitter",
+      "max_attempts": 3,
+      "base_delay_seconds": 60.0,
+      "max_delay_seconds": 3600.0,
+      "multiplier": 2.0,
+      "jitter_ratio": 0.25,
+      "applies_to": [
+        "dispatch",
+        "collect",
+        "real_workers"
+      ],
+      "state_field": "jobs.notes.retry",
+      "clock": "utc_iso8601"
+    },
+    "jobs_with_retry_notes": 0,
+    "jobs_attempted_more_than_once": 0,
+    "max_observed_attempt": 1,
+    "queued_ready": 0,
+    "queued_delayed": 0,
+    "terminal": 0,
+    "exhausted": 0,
+    "reasons": {}
+  },
+  "self_correction": {
+    "enabled": true,
+    "max_feedback_items": 5,
+    "store_retry_evidence": true
+  },
+  "jobs_by_stage": {
+    "build_case": {
+      "done": 51380
+    },
+    "critique": {
+      "done": 51380
+    },
+    "draft_reasoning": {
+      "done": 51380
+    },
+    "export_record": {
+      "done": 51380
+    },
+    "extract_norms": {
+      "done": 51380
+    },
+    "validate": {
+      "done": 51380
+    }
+  },
+  "jobs_by_status": {
+    "done": 308280
+  },
+  "records_by_cluster": {
+    "fintech_aml_kyc": 10284,
+    "insurtech": 10290,
+    "legal_tax": 10266,
+    "regtech_cyber": 10242,
+    "trade_logistics": 10298
+  },
+  "records": 51380,
+  "operations_summary": {
+    "schema_version": 1,
+    "generated_at": "2026-05-05T19:58:40.961772+00:00",
+    "source": {
+      "database": "state/pipeline.db",
+      "reports": {
+        "wave_runner": {
+          "path": "output/reports/wave_runner_report.json",
+          "available": true,
+          "generated_at": "2026-05-04T20:01:40.092157+00:00"
+        },
+        "export": {
+          "path": "output/reports/export_report.json",
+          "available": true,
+          "generated_at": "2026-05-05T19:43:31.813508+00:00"
+        },
+        "diversity": {
+          "path": "output/reports/diversity_report.json",
+          "available": true,
+          "generated_at": "2026-05-05T19:48:06.325101+00:00"
+        }
+      }
+    },
+    "headline": {
+      "state": "idle_no_backlog",
+      "severity": "ok",
+      "message": "no queued work or failed files; current backlog is idle",
+      "ready_work": 0,
+      "delayed_work": 0,
+      "failed_work": 0
+    },
+    "throughput": {
+      "database": {
+        "window_started_at": "2026-05-03T23:03:37.356236+00:00",
+        "window_finished_at": "2026-05-04T19:40:34.137042+00:00",
+        "duration_seconds": 74216.781,
+        "completed_jobs": 308280,
+        "records_created": 51380,
+        "completed_jobs_per_hour": 14953.6,
+        "records_per_hour": 3080.24
+      },
+      "last_wave_report": {
+        "available": true,
+        "mode": "simulate",
+        "serial": true,
+        "started_at": "2026-05-04T15:33:45.151914+00:00",
+        "finished_at": "2026-05-04T20:01:40.092157+00:00",
+        "duration_seconds": 16074.94,
+        "stop_reason": "idle_guard_reached",
+        "totals": {
+          "waves": 324,
+          "progress_units": 450000,
+          "dispatched_jobs": 150000,
+          "simulated_jobs": 150000,
+          "collected_jobs": 150000,
+          "retried_jobs": 0,
+          "failed_jobs": 0
+        },
+        "rates_per_hour": {
+          "progress_units": 100777.98,
+          "dispatched_jobs": 33592.66,
+          "collected_jobs": 33592.66,
+          "failed_jobs": 0.0
+        },
+        "records_delta": 25000,
+        "last_wave": {
+          "wave": 324,
+          "started_at": "2026-05-04T20:01:04.693836+00:00",
+          "finished_at": "2026-05-04T20:01:05.554086+00:00",
+          "progress_units": 0,
+          "dispatched_jobs": 0,
+          "collected_jobs": 0,
+          "retried_jobs": 0,
+          "failed_jobs": 0,
+          "records_after": 51380
+        }
+      }
+    },
+    "retries": {
+      "policy": {
+        "enabled": true,
+        "strategy": "exponential_backoff_with_stable_jitter",
+        "max_attempts": 3,
+        "base_delay_seconds": 60.0,
+        "max_delay_seconds": 3600.0,
+        "multiplier": 2.0,
+        "jitter_ratio": 0.25,
+        "applies_to": [
+          "dispatch",
+          "collect",
+          "real_workers"
+        ],
+        "state_field": "jobs.notes.retry",
+        "clock": "utc_iso8601"
+      },
+      "jobs_with_retry_notes": 0,
+      "jobs_attempted_more_than_once": 0,
+      "max_observed_attempt": 1,
+      "queued_ready": 0,
+      "queued_delayed": 0,
+      "terminal": 0,
+      "exhausted": 0,
+      "reasons": {}
+    },
+    "failures": {
+      "failed_jobs": 0,
+      "queue_failed_files": 0,
+      "wave_report_failed_jobs": 0,
+      "terminal_retry_jobs": 0,
+      "exhausted_retry_jobs": 0,
+      "by_stage": {}
+    },
+    "records": {
+      "total": 51380,
+      "by_cluster": {
+        "fintech_aml_kyc": 10284,
+        "insurtech": 10290,
+        "legal_tax": 10266,
+        "regtech_cyber": 10242,
+        "trade_logistics": 10298
+      },
+      "avg_quality_score": 0.9,
+      "quality_floor": 0.86,
+      "export": {
+        "available": true,
+        "generated_at": "2026-05-05T19:43:31.813508+00:00",
+        "exported_records": 51380,
+        "clusters": [
+          "fintech_aml_kyc",
+          "insurtech",
+          "legal_tax",
+          "regtech_cyber",
+          "trade_logistics"
+        ],
+        "by_cluster": {
+          "fintech_aml_kyc": {
+            "records": 10284,
+            "line_count": 10284,
+            "record_count_matches_lines": true
+          },
+          "insurtech": {
+            "records": 10290,
+            "line_count": 10290,
+            "record_count_matches_lines": true
+          },
+          "legal_tax": {
+            "records": 10266,
+            "line_count": 10266,
+            "record_count_matches_lines": true
+          },
+          "regtech_cyber": {
+            "records": 10242,
+            "line_count": 10242,
+            "record_count_matches_lines": true
+          },
+          "trade_logistics": {
+            "records": 10298,
+            "line_count": 10298,
+            "record_count_matches_lines": true
+          }
+        },
+        "integrity": {
+          "record_count_matches_shards": true,
+          "all_record_counts_match_lines": true,
+          "shard_count": 5
+        }
+      }
+    },
+    "jobs": {
+      "total": 308280,
+      "by_status": {
+        "done": 308280
+      },
+      "by_stage": {
+        "build_case": {
+          "done": 51380
+        },
+        "critique": {
+          "done": 51380
+        },
+        "draft_reasoning": {
+          "done": 51380
+        },
+        "export_record": {
+          "done": 51380
+        },
+        "extract_norms": {
+          "done": 51380
+        },
+        "validate": {
+          "done": 51380
+        }
+      },
+      "queued_due": 0,
+      "queued_delayed": 0,
+      "queue_files": {
+        "pending": 0,
+        "completed": 0,
+        "failed": 0
+      }
+    },
+    "clusters": {
+      "fintech_aml_kyc": {
+        "target_records": 180,
+        "records": 10284,
+        "exported_records": 10284,
+        "avg_quality_score": 0.9,
+        "jobs_total": 61704,
+        "jobs_by_status": {
+          "done": 61704
+        },
+        "jobs_by_stage": {
+          "extract_norms": {
+            "done": 10284
+          },
+          "build_case": {
+            "done": 10284
+          },
+          "draft_reasoning": {
+            "done": 10284
+          },
+          "critique": {
+            "done": 10284
+          },
+          "validate": {
+            "done": 10284
+          },
+          "export_record": {
+            "done": 10284
+          }
+        },
+        "retries": {
+          "jobs_attempted_more_than_once": 0,
+          "jobs_with_retry_notes": 0,
+          "queued_ready": 0,
+          "queued_delayed": 0,
+          "terminal": 0,
+          "exhausted": 0,
+          "reasons": {}
+        },
+        "failures": {
+          "failed_jobs": 0,
+          "terminal_retry_jobs": 0,
+          "exhausted_retry_jobs": 0
+        },
+        "diversity": {
+          "collapse_flags": [
+            "question",
+            "answer",
+            "reasoning_trace"
+          ],
+          "sample_warnings": []
+        },
+        "last_job_updated_at": "2026-05-04T19:40:33.937609+00:00",
+        "last_record_created_at": "2026-05-04T19:40:33.950947+00:00"
+      },
+      "insurtech": {
+        "target_records": 180,
+        "records": 10290,
+        "exported_records": 10290,
+        "avg_quality_score": 0.9,
+        "jobs_total": 61740,
+        "jobs_by_status": {
+          "done": 61740
+        },
+        "jobs_by_stage": {
+          "extract_norms": {
+            "done": 10290
+          },
+          "build_case": {
+            "done": 10290
+          },
+          "draft_reasoning": {
+            "done": 10290
+          },
+          "critique": {
+            "done": 10290
+          },
+          "validate": {
+            "done": 10290
+          },
+          "export_record": {
+            "done": 10290
+          }
+        },
+        "retries": {
+          "jobs_attempted_more_than_once": 0,
+          "jobs_with_retry_notes": 0,
+          "queued_ready": 0,
+          "queued_delayed": 0,
+          "terminal": 0,
+          "exhausted": 0,
+          "reasons": {}
+        },
+        "failures": {
+          "failed_jobs": 0,
+          "terminal_retry_jobs": 0,
+          "exhausted_retry_jobs": 0
+        },
+        "diversity": {
+          "collapse_flags": [
+            "question",
+            "answer",
+            "reasoning_trace"
+          ],
+          "sample_warnings": []
+        },
+        "last_job_updated_at": "2026-05-04T19:40:34.137042+00:00",
+        "last_record_created_at": "2026-05-04T19:40:34.147456+00:00"
+      },
+      "legal_tax": {
+        "target_records": 180,
+        "records": 10266,
+        "exported_records": 10266,
+        "avg_quality_score": 0.9,
+        "jobs_total": 61596,
+        "jobs_by_status": {
+          "done": 61596
+        },
+        "jobs_by_stage": {
+          "extract_norms": {
+            "done": 10266
+          },
+          "build_case": {
+            "done": 10266
+          },
+          "draft_reasoning": {
+            "done": 10266
+          },
+          "critique": {
+            "done": 10266
+          },
+          "validate": {
+            "done": 10266
+          },
+          "export_record": {
+            "done": 10266
+          }
+        },
+        "retries": {
+          "jobs_attempted_more_than_once": 0,
+          "jobs_with_retry_notes": 0,
+          "queued_ready": 0,
+          "queued_delayed": 0,
+          "terminal": 0,
+          "exhausted": 0,
+          "reasons": {}
+        },
+        "failures": {
+          "failed_jobs": 0,
+          "terminal_retry_jobs": 0,
+          "exhausted_retry_jobs": 0
+        },
+        "diversity": {
+          "collapse_flags": [
+            "question",
+            "answer",
+            "reasoning_trace"
+          ],
+          "sample_warnings": []
+        },
+        "last_job_updated_at": "2026-05-04T19:40:33.917624+00:00",
+        "last_record_created_at": "2026-05-04T19:40:33.928756+00:00"
+      },
+      "regtech_cyber": {
+        "target_records": 180,
+        "records": 10242,
+        "exported_records": 10242,
+        "avg_quality_score": 0.9,
+        "jobs_total": 61452,
+        "jobs_by_status": {
+          "done": 61452
+        },
+        "jobs_by_stage": {
+          "extract_norms": {
+            "done": 10242
+          },
+          "build_case": {
+            "done": 10242
+          },
+          "draft_reasoning": {
+            "done": 10242
+          },
+          "critique": {
+            "done": 10242
+          },
+          "validate": {
+            "done": 10242
+          },
+          "export_record": {
+            "done": 10242
+          }
+        },
+        "retries": {
+          "jobs_attempted_more_than_once": 0,
+          "jobs_with_retry_notes": 0,
+          "queued_ready": 0,
+          "queued_delayed": 0,
+          "terminal": 0,
+          "exhausted": 0,
+          "reasons": {}
+        },
+        "failures": {
+          "failed_jobs": 0,
+          "terminal_retry_jobs": 0,
+          "exhausted_retry_jobs": 0
+        },
+        "diversity": {
+          "collapse_flags": [
+            "question",
+            "answer",
+            "reasoning_trace"
+          ],
+          "sample_warnings": []
+        },
+        "last_job_updated_at": "2026-05-04T19:40:34.043684+00:00",
+        "last_record_created_at": "2026-05-04T19:40:34.054263+00:00"
+      },
+      "trade_logistics": {
+        "target_records": 180,
+        "records": 10298,
+        "exported_records": 10298,
+        "avg_quality_score": 0.9,
+        "jobs_total": 61788,
+        "jobs_by_status": {
+          "done": 61788
+        },
+        "jobs_by_stage": {
+          "extract_norms": {
+            "done": 10298
+          },
+          "build_case": {
+            "done": 10298
+          },
+          "draft_reasoning": {
+            "done": 10298
+          },
+          "critique": {
+            "done": 10298
+          },
+          "validate": {
+            "done": 10298
+          },
+          "export_record": {
+            "done": 10298
+          }
+        },
+        "retries": {
+          "jobs_attempted_more_than_once": 0,
+          "jobs_with_retry_notes": 0,
+          "queued_ready": 0,
+          "queued_delayed": 0,
+          "terminal": 0,
+          "exhausted": 0,
+          "reasons": {}
+        },
+        "failures": {
+          "failed_jobs": 0,
+          "terminal_retry_jobs": 0,
+          "exhausted_retry_jobs": 0
+        },
+        "diversity": {
+          "collapse_flags": [
+            "question",
+            "answer",
+            "reasoning_trace"
+          ],
+          "sample_warnings": []
+        },
+        "last_job_updated_at": "2026-05-04T19:40:34.100483+00:00",
+        "last_record_created_at": "2026-05-04T19:40:34.110706+00:00"
+      }
+    }
+  }
+}

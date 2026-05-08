@@ -1,0 +1,964 @@
+{
+  "name": "codex-loop-vscode-agent",
+  "displayName": "Codex Loop Agent",
+  "description": "Runs a local task queue through VS Code language models and writes generated files into the workspace.",
+  "version": "0.1.0",
+  "publisher": "local",
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onCommand:codexLoop.openControlCenter",
+    "onCommand:codexLoop.toggle",
+    "onCommand:codexLoop.start",
+    "onCommand:codexLoop.stop",
+    "onCommand:codexLoop.runNext",
+    "onCommand:codexLoop.openTasks",
+    "onCommand:codexLoop.createTasksTemplate",
+    "onCommand:codexLoop.resetState",
+    "onCommand:codexLoop.diagnoseModels",
+    "onCommand:codexLoop.startFactory",
+    "onCommand:codexLoop.startProductHuntFactory",
+    "onCommand:codexLoop.startSaasPortfolioFactory",
+    "onCommand:codexLoop.startNuxtTauriFactory",
+    "onCommand:codexLoop.startFreePromptFactory",
+    "onCommand:codexLoop.startForeverFactory",
+    "onCommand:codexLoop.startParallelFactory",
+    "onCommand:codexLoop.startTaskQueue",
+    "onCommand:codexLoop.openFreePrompt",
+    "onCommand:codexLoop.openAgentLog",
+    "onCommand:codexLoop.openPixelOpsEvents",
+    "onCommand:codexLoop.openPixelAgentsPanel",
+    "onCommand:codexLoop.openVisualCockpit",
+    "onCommand:codexLoop.runPreflight",
+    "onCommand:codexLoop.openPreflightReport",
+    "onCommand:codexLoop.openScorecard",
+    "onCommand:codexLoop.openRuntimeRiskReport",
+    "onCommand:codexLoop.openOutputFrontierReport",
+    "onCommand:codexLoop.openFrontierGovernanceReport",
+    "onCommand:codexLoop.openArtifactPassport",
+    "onCommand:codexLoop.runCanarySelfCheck",
+    "onCommand:codexLoop.rollbackLatestSnapshot"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codexLoop.openControlCenter",
+        "title": "Codex Loop: Open Control Center"
+      },
+      {
+        "command": "codexLoop.toggle",
+        "title": "Codex Loop: Toggle Agent"
+      },
+      {
+        "command": "codexLoop.start",
+        "title": "Codex Loop: Start Agent"
+      },
+      {
+        "command": "codexLoop.stop",
+        "title": "Codex Loop: Stop Agent"
+      },
+      {
+        "command": "codexLoop.runNext",
+        "title": "Codex Loop: Run Next Task"
+      },
+      {
+        "command": "codexLoop.openTasks",
+        "title": "Codex Loop: Open tasks.json"
+      },
+      {
+        "command": "codexLoop.createTasksTemplate",
+        "title": "Codex Loop: Create tasks.json Template"
+      },
+      {
+        "command": "codexLoop.resetState",
+        "title": "Codex Loop: Reset Agent State"
+      },
+      {
+        "command": "codexLoop.diagnoseModels",
+        "title": "Codex Loop: Diagnose Available Models"
+      },
+      {
+        "command": "codexLoop.startFactory",
+        "title": "Codex Loop: Start Full Factory"
+      },
+      {
+        "command": "codexLoop.startProductHuntFactory",
+        "title": "Codex Loop: Start Product Hunt MVP Factory"
+      },
+      {
+        "command": "codexLoop.startSaasPortfolioFactory",
+        "title": "Codex Loop: Start SaaS Portfolio Factory"
+      },
+      {
+        "command": "codexLoop.startNuxtTauriFactory",
+        "title": "Codex Loop: Start Nuxt/Tauri Desktop Factory"
+      },
+      {
+        "command": "codexLoop.startFreePromptFactory",
+        "title": "Codex Loop: Start Free Prompt Factory"
+      },
+      {
+        "command": "codexLoop.startForeverFactory",
+        "title": "Codex Loop: Start Forever Factory"
+      },
+      {
+        "command": "codexLoop.startParallelFactory",
+        "title": "Codex Loop: Start Parallel Factory"
+      },
+      {
+        "command": "codexLoop.startTaskQueue",
+        "title": "Codex Loop: Start tasks.json Queue Only"
+      },
+      {
+        "command": "codexLoop.openFreePrompt",
+        "title": "Codex Loop: Open factory-prompt.md"
+      },
+      {
+        "command": "codexLoop.openAgentLog",
+        "title": "Codex Loop: Open agent.log"
+      },
+      {
+        "command": "codexLoop.openPixelOpsEvents",
+        "title": "Codex Loop: Open Pixel Ops Events"
+      },
+      {
+        "command": "codexLoop.openPixelAgentsPanel",
+        "title": "Codex Loop: Open Pixel Agents Panel"
+      },
+      {
+        "command": "codexLoop.openVisualCockpit",
+        "title": "Codex Loop: Open Visual Cockpit"
+      },
+      {
+        "command": "codexLoop.runPreflight",
+        "title": "Codex Loop: Run Preflight Scorecard"
+      },
+      {
+        "command": "codexLoop.openPreflightReport",
+        "title": "Codex Loop: Open Preflight Report"
+      },
+      {
+        "command": "codexLoop.openScorecard",
+        "title": "Codex Loop: Open Factory Scorecard"
+      },
+      {
+        "command": "codexLoop.openRuntimeRiskReport",
+        "title": "Codex Loop: Open Runtime Risk Report"
+      },
+      {
+        "command": "codexLoop.openOutputFrontierReport",
+        "title": "Codex Loop: Open Output Frontier Report"
+      },
+      {
+        "command": "codexLoop.openFrontierGovernanceReport",
+        "title": "Codex Loop: Open Frontier Governance Report"
+      },
+      {
+        "command": "codexLoop.openArtifactPassport",
+        "title": "Codex Loop: Open Artifact Passport"
+      },
+      {
+        "command": "codexLoop.runCanarySelfCheck",
+        "title": "Codex Loop: Run Canary Self-Check"
+      },
+      {
+        "command": "codexLoop.rollbackLatestSnapshot",
+        "title": "Codex Loop: Rollback Latest Snapshot"
+      }
+    ],
+    "configuration": {
+      "title": "Codex Loop Agent",
+      "properties": {
+        "codexLoop.modelVendor": {
+          "type": "string",
+          "default": "copilot",
+          "description": "Language model vendor selector. Use 'copilot' for GitHub Copilot models."
+        },
+        "codexLoop.modelFamily": {
+          "type": "string",
+          "default": "",
+          "description": "Optional language model family selector, such as gpt-4o. Leave empty to accept any family from the vendor."
+        },
+        "codexLoop.modelId": {
+          "type": "string",
+          "default": "",
+          "description": "Optional exact language model id selector. Leave empty unless you know the model id."
+        },
+        "codexLoop.transport": {
+          "type": "string",
+          "enum": [
+            "hybrid",
+            "lmApi",
+            "internalCommand",
+            "codexCli"
+          ],
+          "default": "codexCli",
+          "description": "How to run the factory. codexCli runs OpenAI Codex CLI non-interactively and lets it edit the workspace directly; hybrid mirrors prompts to Copilot Chat internals and uses vscode.lm for a parseable response; lmApi only uses the official VS Code Language Model API; internalCommand only uses undocumented Copilot Chat commands and exported events when available."
+        },
+        "codexLoop.codexExecutable": {
+          "type": "string",
+          "default": "codex",
+          "description": "Codex CLI executable used by codexCli transport."
+        },
+        "codexLoop.codexModel": {
+          "type": "string",
+          "default": "",
+          "description": "Optional model override for codex exec. Leave empty to use ~/.codex/config.toml."
+        },
+        "codexLoop.codexReasoningEffort": {
+          "type": "string",
+          "enum": [
+            "",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "",
+          "description": "Optional reasoning effort override for codex exec. Leave empty to use ~/.codex/config.toml."
+        },
+        "codexLoop.codexSandbox": {
+          "type": "string",
+          "enum": [
+            "read-only",
+            "workspace-write",
+            "danger-full-access"
+          ],
+          "default": "workspace-write",
+          "description": "Sandbox mode passed to codex exec."
+        },
+        "codexLoop.codexApprovalPolicy": {
+          "type": "string",
+          "enum": [
+            "untrusted",
+            "on-request",
+            "never"
+          ],
+          "default": "never",
+          "description": "Approval policy passed to codex exec. Use never for unattended factory runs."
+        },
+        "codexLoop.codexWebSearch": {
+          "type": "string",
+          "enum": [
+            "disabled",
+            "cached",
+            "live"
+          ],
+          "default": "cached",
+          "description": "Codex web_search config for codex exec. Use live for fresh Product Hunt style research."
+        },
+        "codexLoop.codexExtraArgs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Extra arguments appended to codex exec before the prompt stdin marker."
+        },
+        "codexLoop.factoryEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "When Start is pressed, run the full factory pipeline: idea hunting, task synthesis, build, verify, repair, and review."
+        },
+        "codexLoop.factoryRegenerateTasks": {
+          "type": "boolean",
+          "default": false,
+          "description": "Regenerate Product Hunt inspired ideas and tasks even when tasks.json already exists."
+        },
+        "codexLoop.factoryPreset": {
+          "type": "string",
+          "enum": [
+            "productHuntMvp",
+            "packagedSaasPortfolio",
+            "nuxtTauriDesktopSaas",
+            "freePrompt"
+          ],
+          "default": "productHuntMvp",
+          "description": "Factory preset. productHuntMvp builds one focused MVP; packagedSaasPortfolio researches niches and builds a portfolio of sellable SaaS products; nuxtTauriDesktopSaas targets Nuxt/Tauri desktop artifacts; freePrompt turns factory-prompt.md into an execution plan."
+        },
+        "codexLoop.factoryIdeaCount": {
+          "type": "number",
+          "default": 8,
+          "minimum": 1,
+          "maximum": 30,
+          "description": "Number of market ideas the idea-hunter phase should collect or synthesize."
+        },
+        "codexLoop.factoryTaskCount": {
+          "type": "number",
+          "default": 35,
+          "minimum": 5,
+          "maximum": 200,
+          "description": "Number of implementation tasks to synthesize into tasks.json."
+        },
+        "codexLoop.factorySource": {
+          "type": "string",
+          "default": "Product Hunt",
+          "description": "Research source for idea-hunter. Product Hunt is the default, but this can be any market/source description."
+        },
+        "codexLoop.factoryProductCategory": {
+          "type": "string",
+          "default": "AI tools, developer tools, SaaS, productivity, finance, automation",
+          "description": "Categories the factory should bias toward while hunting ideas."
+        },
+        "codexLoop.factoryFreePromptFile": {
+          "type": "string",
+          "default": "factory-prompt.md",
+          "description": "Workspace-relative markdown file used by the freePrompt factory preset."
+        },
+        "codexLoop.factoryProjectIsolationEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "For factory presets, create a fresh product workspace folder before running so generated apps do not overwrite the control workspace."
+        },
+        "codexLoop.factoryProjectOutputRoot": {
+          "type": "string",
+          "default": "products",
+          "description": "Workspace-relative folder where isolated factory product workspaces are created, for example products/MVP-PRODUCTHUNT-001."
+        },
+        "codexLoop.factoryProjectSlugPrefix": {
+          "type": "string",
+          "default": "",
+          "description": "Optional uppercase slug prefix for isolated factory workspaces. Leave empty to derive one from the selected preset."
+        },
+        "codexLoop.githubScoutEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable GitHub repository intelligence phases for planning, repairs, and final frontier rescue."
+        },
+        "codexLoop.githubScoutUseMcp": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask Codex to prefer configured GitHub MCP/tools when available, falling back to web search or gh."
+        },
+        "codexLoop.githubScoutDuringPlanning": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run github-scout between idea-hunter and task-synthesizer."
+        },
+        "codexLoop.githubScoutDuringRepair": {
+          "type": "boolean",
+          "default": true,
+          "description": "Allow repair prompts to search GitHub examples when verification failures are hard."
+        },
+        "codexLoop.githubScoutDuringFinalReview": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run a final GitHub scout pass to close remaining acceptance frontier gaps."
+        },
+        "codexLoop.githubScoutRecencyDays": {
+          "type": "number",
+          "default": 7,
+          "minimum": 1,
+          "maximum": 365,
+          "description": "Recent window in days for GitHub commit/repository searches, especially agent-authored work."
+        },
+        "codexLoop.githubScoutMaxRepos": {
+          "type": "number",
+          "default": 12,
+          "minimum": 1,
+          "maximum": 50,
+          "description": "Maximum repositories/examples the GitHub scout should inspect before synthesizing."
+        },
+        "codexLoop.githubScoutQuerySeeds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "recent AI agent commits",
+            "Claude generated app implementation",
+            "Codex generated MVP",
+            "Nuxt Tauri SaaS",
+            "Playwright coverage safe coding review"
+          ],
+          "description": "Seed queries for GitHub scout searches."
+        },
+        "codexLoop.githubScoutLicensePolicy": {
+          "type": "string",
+          "enum": [
+            "permissiveOnly",
+            "patternsOnly"
+          ],
+          "default": "permissiveOnly",
+          "description": "Reuse policy. permissiveOnly allows adaptation from permissively licensed repos with attribution; patternsOnly uses repositories as inspiration only."
+        },
+        "codexLoop.capabilityAutodiscoveryEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run a capability autodiscovery phase that inventories local Codex skills/plugins such as imagegen, presentations, browser, v0, GitHub, and Vercel helpers."
+        },
+        "codexLoop.creativeStudioEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable Creative Studio phases for image assets, image-to-web, presentations, scroll storytelling, motion demos, and launch visuals."
+        },
+        "codexLoop.imageGenerationEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask Creative Studio agents to generate or prepare image assets when image tools/skills are available."
+        },
+        "codexLoop.imageToWebEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask Creative Studio agents to convert reference images, screenshots, or generated mockups into web/UI implementation tasks."
+        },
+        "codexLoop.presentationDeckEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask Creative Studio agents to create pitch decks, sales decks, or presentation briefs/assets when relevant."
+        },
+        "codexLoop.scrollStorytellingEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask agents to plan cinematic scroll-driven storytelling experiences such as sequential mechanical/gear reveals."
+        },
+        "codexLoop.motionDemoEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask agents to plan and build motion demos, product explainers, and interaction showcases where useful."
+        },
+        "codexLoop.creativeAssetTargets": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "brand-system",
+            "hero-images",
+            "product-mockups",
+            "landing-scroll-story",
+            "pitch-deck",
+            "social-launch-assets",
+            "image-to-web-reference"
+          ],
+          "description": "Creative artifacts the factory should plan and audit."
+        },
+        "codexLoop.creativeOutputRoot": {
+          "type": "string",
+          "default": "creative",
+          "description": "Workspace-relative folder for generated or planned creative assets."
+        },
+        "codexLoop.imageGenerationPolicy": {
+          "type": "string",
+          "enum": [
+            "builtinPreferred",
+            "promptsOnly"
+          ],
+          "default": "builtinPreferred",
+          "description": "Image generation policy. builtinPreferred asks Codex to use imagegen when available; promptsOnly creates prompts/specs without claiming generated assets."
+        },
+        "codexLoop.portfolioProductCount": {
+          "type": "number",
+          "default": 5,
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Number of SaaS products to design/build in packagedSaasPortfolio mode."
+        },
+        "codexLoop.portfolioResearchSources": {
+          "type": "string",
+          "default": "Reddit niche subreddits, professional forums, Trustpilot reviews, G2/Capterra-style reviews, app marketplaces, Shopify app reviews, Chrome Web Store reviews",
+          "description": "Sources the SaaS portfolio idea-hunter should research or approximate through web search."
+        },
+        "codexLoop.portfolioOutputRoot": {
+          "type": "string",
+          "default": "products",
+          "description": "Folder where packaged SaaS products should be built."
+        },
+        "codexLoop.portfolioSaasStack": {
+          "type": "string",
+          "default": "React + TypeScript frontend, Python FastAPI backend, PostgreSQL schema, Stripe billing stubs, Docker, Railway-ready deployment notes",
+          "description": "Preferred technical stack for packagedSaasPortfolio mode."
+        },
+        "codexLoop.portfolioDeploymentTarget": {
+          "type": "string",
+          "default": "Railway",
+          "description": "Deployment target to prepare for each packaged SaaS."
+        },
+        "codexLoop.artifactTargets": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "web-app",
+            "desktop-tauri-windows-exe",
+            "docs-and-seo"
+          ],
+          "description": "Artifacts the factory should plan toward, such as web-app, desktop-tauri-windows-exe, api-service, docs-and-seo, or packaged-saas."
+        },
+        "codexLoop.desktopAppStack": {
+          "type": "string",
+          "default": "Nuxt 3 + Tauri 2 + TypeScript; Windows .exe build target",
+          "description": "Preferred stack and packaging target for desktop artifact generation."
+        },
+        "codexLoop.coverageTargetPercent": {
+          "type": "number",
+          "default": 80,
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Target automated test coverage percentage requested from generated projects."
+        },
+        "codexLoop.acceptanceFrontiers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "product-market-fit",
+            "implementation",
+            "test-coverage",
+            "browser-navigation-render",
+            "safe-coding-privacy",
+            "seo-content",
+            "packaging-artifact",
+            "release-handoff"
+          ],
+          "description": "Named acceptance frontiers the final review must score before declaring the artifact finished."
+        },
+        "codexLoop.frontierReviewEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run a final acceptance frontier review that can fail the artifact even if compilation passed."
+        },
+        "codexLoop.browserQaEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask planning/review agents to include real browser navigation and rendering checks when the project has a frontend."
+        },
+        "codexLoop.visualQaEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask agents to include visual/rendering QA expectations, screenshots, responsive checks, and layout review."
+        },
+        "codexLoop.packagingEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask agents to plan and audit packaging artifacts such as Tauri Windows .exe when relevant."
+        },
+        "codexLoop.seoContentEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask agents to include SEO, landing, positioning, and blog/content departments when relevant."
+        },
+        "codexLoop.departmentCouncilEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask agents to simulate a multi-department review council across product, engineering, QA, safe-coding/privacy, growth, SEO, design, packaging, and release."
+        },
+        "codexLoop.qualityGateProfile": {
+          "type": "string",
+          "enum": [
+            "lean",
+            "standard",
+            "strict"
+          ],
+          "default": "strict",
+          "description": "Quality gate profile for factory runs. strict runs post-task QA and safe-coding/privacy reviews plus final release readiness."
+        },
+        "codexLoop.microtaskMaxMinutes": {
+          "type": "number",
+          "default": 20,
+          "minimum": 5,
+          "maximum": 90,
+          "description": "Target maximum size for synthesized microtasks, in minutes of autonomous work."
+        },
+        "codexLoop.microtaskRequiresDefinitionOfDone": {
+          "type": "boolean",
+          "default": true,
+          "description": "Require synthesized tasks to include explicit Definition of Done and verification expectations."
+        },
+        "codexLoop.postTaskAuditEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run quality and safe-coding/privacy review phases after each completed task when the quality profile is not lean."
+        },
+        "codexLoop.qaAuditEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run a QA/UX/code-quality audit pass after each completed task."
+        },
+        "codexLoop.securityAuditEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run a defensive safe-coding/privacy review pass after each completed task."
+        },
+        "codexLoop.releaseReadinessEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run a final release readiness audit after the final reviewer."
+        },
+        "codexLoop.pixelOpsEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Emit JSONL events for a Pixie/Pixel Ops visualizer layer."
+        },
+        "codexLoop.pixelOpsProvider": {
+          "type": "string",
+          "enum": [
+            "pixelAgentsCompatible",
+            "genericJsonl"
+          ],
+          "default": "pixelAgentsCompatible",
+          "description": "Event stream flavor for visualizer integrations. pixelAgentsCompatible is intended for adapters/forks inspired by pixel-agents."
+        },
+        "codexLoop.pixelOpsEventLog": {
+          "type": "string",
+          "default": ".codex-loop/pixel-ops/events.jsonl",
+          "description": "Workspace-relative JSONL file where factory rooms, phases, tasks, audits, repairs and verification events are emitted."
+        },
+        "codexLoop.pixelOpsRoomsEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Map events into named rooms such as Research Room, Build Floor, QA Lab, Security Room and Creative Studio."
+        },
+        "codexLoop.pixelAgentsBridgeEnabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Optionally forward Codex Loop activity to a running Pixel Agents extension server as hook-compatible external-agent events. Disabled by default because upstream Pixel Agents is Claude-oriented."
+        },
+        "codexLoop.pixelAgentsBridgeProviderId": {
+          "type": "string",
+          "default": "claude",
+          "description": "Provider id used when posting to Pixel Agents /api/hooks/<provider>. Current upstream Pixel Agents normalizes through the Claude provider, so 'claude' is the compatible default."
+        },
+        "codexLoop.pixelAgentsAutoOpen": {
+          "type": "boolean",
+          "default": false,
+          "description": "Optionally open/activate the Pixel Agents panel before factory runs. The built-in Codex Factory Cockpit is the default zero-setup cockpit."
+        },
+        "codexLoop.pixelAgentsAutoInstall": {
+          "type": "boolean",
+          "default": false,
+          "description": "Optionally attempt to install the Pixel Agents marketplace extension if it is missing. Disabled by default to avoid surprising users with a Claude-oriented UI."
+        },
+        "codexLoop.pixelAgentsStartupWaitMs": {
+          "type": "number",
+          "default": 8000,
+          "minimum": 500,
+          "description": "How long Codex Loop waits for Pixel Agents to create ~/.pixel-agents/server.json before continuing without blocking the factory."
+        },
+        "codexLoop.pixelAgentsBridgeSessionScope": {
+          "type": "string",
+          "enum": [
+            "workspace",
+            "room",
+            "agent"
+          ],
+          "default": "room",
+          "description": "How Codex Loop maps activity into Pixel Agents characters. workspace creates one character, room creates one per department room, agent creates one per room+agent."
+        },
+        "codexLoop.visualCockpitEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Open Codex Loop's built-in visual cockpit automatically as a zero-setup fallback/companion to Pixel Agents."
+        },
+        "codexLoop.visualCockpitRefreshMs": {
+          "type": "number",
+          "default": 1000,
+          "minimum": 250,
+          "description": "Refresh interval for the built-in visual cockpit."
+        },
+        "codexLoop.visualCockpitMaxEvents": {
+          "type": "number",
+          "default": 300,
+          "minimum": 25,
+          "maximum": 5000,
+          "description": "Maximum Pixel Ops events kept in the built-in cockpit snapshot."
+        },
+        "codexLoop.parallelWorkers": {
+          "type": "number",
+          "default": 1,
+          "minimum": 1,
+          "maximum": 8,
+          "description": "Requested worker count for planning and visualisation. The runner remains sequential in one workspace unless an experimental disjoint-folder strategy is implemented."
+        },
+        "codexLoop.parallelStrategy": {
+          "type": "string",
+          "enum": [
+            "singleWorkspaceSequential",
+            "multiWorkspaceManual",
+            "disjointFoldersExperimental"
+          ],
+          "default": "singleWorkspaceSequential",
+          "description": "Parallelism policy. multiWorkspaceManual means run separate VSCode windows/worktrees. disjointFoldersExperimental is only for isolated product folders."
+        },
+        "codexLoop.parallelSafetyMode": {
+          "type": "string",
+          "enum": [
+            "safe",
+            "experimental"
+          ],
+          "default": "safe",
+          "description": "Safety mode for parallel planning. safe forbids concurrent writes to the same workspace."
+        },
+        "codexLoop.parallelSchedulerEnabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Run eligible disjoint tasks in isolated parallel workers and integrate changes back into the main workspace."
+        },
+        "codexLoop.parallelIsolationMode": {
+          "type": "string",
+          "enum": [
+            "workspaceCopies",
+            "gitWorktrees"
+          ],
+          "default": "workspaceCopies",
+          "description": "Isolation backend for parallel workers. workspaceCopies copies the current workspace; gitWorktrees attempts git worktree add --detach and falls back to workspaceCopies when unavailable."
+        },
+        "codexLoop.parallelConflictPolicy": {
+          "type": "string",
+          "enum": [
+            "failOnConflict",
+            "supervisorRepair"
+          ],
+          "default": "failOnConflict",
+          "description": "What to do when two workers edit the same file. failOnConflict marks those tasks failed; supervisorRepair leaves evidence for repair passes."
+        },
+        "codexLoop.parallelSandboxRoot": {
+          "type": "string",
+          "default": ".codex-loop/parallel-sandboxes",
+          "description": "Workspace-relative folder for isolated worker copies."
+        },
+        "codexLoop.parallelVerifyAfterBatch": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run verification in the main workspace after integrating each parallel batch."
+        },
+        "codexLoop.parallelCleanupSandboxes": {
+          "type": "boolean",
+          "default": true,
+          "description": "Delete successful worker sandboxes after a parallel batch to avoid disk growth during long runs."
+        },
+        "codexLoop.parallelKeepFailedSandboxes": {
+          "type": "boolean",
+          "default": true,
+          "description": "Keep failed/conflicted worker sandboxes for debugging while cleaning successful ones."
+        },
+        "codexLoop.factoryAdaptivePlanningEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "After the queue finishes, ask Codex to decide whether the mission is done or whether tasks.json needs more generated tasks."
+        },
+        "codexLoop.factoryAdaptiveMaxCycles": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0,
+          "maximum": 50,
+          "description": "Maximum continuation-planner cycles after the queue is exhausted. Use 0 for unlimited within the autonomy budget."
+        },
+        "codexLoop.factoryAutonomyBudgetHours": {
+          "type": "number",
+          "default": 4,
+          "minimum": 0,
+          "maximum": 72,
+          "description": "Wall-clock budget for adaptive autonomous runs. Use 0 for no time budget."
+        },
+        "codexLoop.factoryBacklogReviewEveryTasks": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 50,
+          "description": "Run a backlog mutation review every N completed tasks. 0 disables mid-run backlog mutation."
+        },
+        "codexLoop.factoryContinuationTaskCount": {
+          "type": "number",
+          "default": 20,
+          "minimum": 1,
+          "maximum": 100,
+          "description": "Target number of new microtasks the continuation planner may append when it decides the mission should continue."
+        },
+        "codexLoop.factoryDecisionGuardEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run a supervisor guard before accepting a done/blocked/empty-continuation decision."
+        },
+        "codexLoop.factoryRestartOnBadDecision": {
+          "type": "boolean",
+          "default": true,
+          "description": "Allow the supervisor guard to append tasks or restart the same selected preset when it detects a bad stop decision."
+        },
+        "codexLoop.factoryForeverModeEnabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Keep the factory alive indefinitely: ignore autonomy budget and adaptive cycle limits, and let the supervisor restart the same preset until manually stopped or externally blocked."
+        },
+        "codexLoop.factoryMaxSupervisorRestarts": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Maximum supervisor-triggered restarts when forever mode is disabled. 0 means unlimited."
+        },
+        "codexLoop.factoryRestartDelayMs": {
+          "type": "number",
+          "default": 30000,
+          "minimum": 0,
+          "description": "Delay before continuing after a supervisor-triggered restart."
+        },
+        "codexLoop.factoryOrgGraphEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Generate an explicit elite-agent organization graph for the factory: hierarchy, roles, loops, decisions, validations and escalation paths."
+        },
+        "codexLoop.factoryEliteAgentCount": {
+          "type": "number",
+          "default": 108,
+          "minimum": 24,
+          "maximum": 200,
+          "description": "Target number of simulated elite specialist roles in the factory organization graph."
+        },
+        "codexLoop.factoryOrgGraphDepth": {
+          "type": "string",
+          "enum": [
+            "standard",
+            "full"
+          ],
+          "default": "full",
+          "description": "Depth of generated organization graph artifacts. full creates detailed rosters, graph edges, quorums and loop catalogues."
+        },
+        "codexLoop.factoryDecisionQuorumEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Require simulated multi-role quorum for major decisions such as architecture, release, restart, safe-coding exceptions and product pivots."
+        },
+        "codexLoop.verifyAfterEachTask": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run verification commands after every completed build task."
+        },
+        "codexLoop.verificationCommands": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "auto"
+          ],
+          "description": "Verification commands. Use ['auto'] to infer install/test/build commands from the workspace."
+        },
+        "codexLoop.installDependenciesForVerification": {
+          "type": "boolean",
+          "default": true,
+          "description": "When auto-verifying a Node project, run npm install if package.json exists and node_modules does not."
+        },
+        "codexLoop.repairOnVerificationFailure": {
+          "type": "boolean",
+          "default": true,
+          "description": "When verification fails, launch Codex repair attempts with the failing logs."
+        },
+        "codexLoop.maxRepairAttempts": {
+          "type": "number",
+          "default": 2,
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Maximum repair attempts after a failed verification phase."
+        },
+        "codexLoop.policySafeModeEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Harden prompts before sending them to Codex by reframing risky wording into local defensive safe-coding language."
+        },
+        "codexLoop.pauseOnFailedVerification": {
+          "type": "boolean",
+          "default": true,
+          "description": "Pause the factory when a task remains failed after repairs, even if continueOnError is true. Prevents building on a red test suite."
+        },
+        "codexLoop.reviewAtEnd": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run a final Codex review/cleanup pass after the queue completes."
+        },
+        "codexLoop.maxTasksPerRun": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "description": "Maximum number of tasks to run after pressing Start. Use 0 for the whole queue."
+        },
+        "codexLoop.maxRetries": {
+          "type": "number",
+          "default": 3,
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Maximum attempts per task when no parseable response is obtained."
+        },
+        "codexLoop.responseTimeoutMs": {
+          "type": "number",
+          "default": 900000,
+          "minimum": 30000,
+          "description": "Maximum time to wait for one model response, in milliseconds."
+        },
+        "codexLoop.retryDelayMs": {
+          "type": "number",
+          "default": 10000,
+          "minimum": 0,
+          "description": "Delay before retrying a failed task attempt, in milliseconds."
+        },
+        "codexLoop.delayBetweenTasksMs": {
+          "type": "number",
+          "default": 1500,
+          "minimum": 0,
+          "description": "Delay between tasks in milliseconds."
+        },
+        "codexLoop.allowOverwrite": {
+          "type": "boolean",
+          "default": true,
+          "description": "Allow generated files to overwrite existing files in the workspace."
+        },
+        "codexLoop.createBackups": {
+          "type": "boolean",
+          "default": true,
+          "description": "Write backups before overwriting files and create rollback snapshots for declared task files before Codex CLI edits."
+        },
+        "codexLoop.continueOnError": {
+          "type": "boolean",
+          "default": true,
+          "description": "Continue with the next task when one task fails."
+        },
+        "codexLoop.requireFileBlocks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Treat a model response with no parseable FILE code blocks as a failed task."
+        },
+        "codexLoop.responseArchiveFolder": {
+          "type": "string",
+          "default": ".codex-loop/responses",
+          "description": "Workspace-relative folder where raw model responses are archived."
+        },
+        "codexLoop.createDefaultFilesForUnnamedBlocks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Create file1.ext style files when a markdown code block has no detectable filename."
+        },
+        "codexLoop.showOutputOnStart": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show the Codex Loop output channel automatically when a run starts. Leave false to prefer the built-in visual cockpit."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "tsc --noEmit -p ./",
+    "clean": "if exist out rmdir /s /q out",
+    "pilot:bundle": "node scripts/prepare-pilot-bundle.mjs",
+    "pilot:zip": "powershell -ExecutionPolicy Bypass -File scripts/zip-pilot-bundle.ps1",
+    "pilot:verify": "npm run lint && npm run compile && npm run pilot:bundle"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "@types/vscode": "1.100.0",
+    "typescript": "^5.8.3"
+  }
+}
